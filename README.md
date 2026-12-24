@@ -1,387 +1,198 @@
-<a id="english"></a>
+**English** · [繁體中文](./README.zh-TW.md)
 
-<p align="right">
-  <strong>English</strong> · <a href="./README.zh-TW.md">繁體中文</a>
-</p>
+<img src="./assets/profile-cover.svg" width="100%" alt="">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-dark.svg">
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg">
-    <img src="./assets/profile-hero-light.svg" width="100%" alt="Ted Huang: Enterprise IT experience, applied to AI agent systems.">
-  </picture>
-</p>
+# Ted Huang
 
-<p align="center">
-  <strong>Enterprise IT operator building practical AI systems.</strong><br>
-  Multi-AI workflows · Agent governance · Durable memory
-</p>
+**Enterprise IT, manufacturing systems, cybersecurity, and applied AI**
 
-<p align="center">
-  <a href="https://ai-sister.com"><strong>Visit Ai-Sister Web ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://teddashh.github.io/"><strong>All 23 project pages →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:ted@ted-h.com"><strong>Email ↗</strong></a>
-</p>
+When a production line stopped, supervisors needed to know which machine stopped, for how long, and what that meant for output. My team and I connected more than 100 packaging and filling machines to SQL Server and replaced manual production reporting with automated daily reports on overall equipment effectiveness (OEE).
 
-<table width="100%">
-  <tr>
-    <td width="33%" align="center">
-      <strong>20 years</strong><br><sub>Enterprise IT</sub>
-    </td>
-    <td width="33%" align="center">
-      <strong>23 projects</strong><br><sub>Bilingual project pages</sub>
-    </td>
-    <td width="33%" align="center">
-      <strong>4 AI systems</strong><br><sub>Claude · GPT · Gemini · Grok</sub>
-    </td>
-  </tr>
-</table>
+Today I work in cybersecurity across manufacturing sites and build AI software. I design for questions people need to answer for themselves. What did the model provider receive? Which record supports this sentence? Does the configuration a machine reports match the one I assigned?
 
----
+[Website](https://www.ted-h.com/) · [Portfolio](https://teddashh.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [Email](mailto:ted@ted-h.com)
 
-## Documentation.
+## Featured projects
 
-* [API Reference](./docs/api-reference.md)
-* [Dashboard Telemetry](./docs/dashboard-telemetry.md)
+| Project | What people can do |
+| --- | --- |
+| [Training System](https://teddashh.github.io/cases/Training-System/?lang=en) | Practice a shift handoff, then apply the rule to a new order. Supervisors can check attendance, completion, and scores separately. [Try the case](https://teddashh.github.io/Training-System/demo/?lang=en&course=handover) |
+| [Control AI Chat](https://teddashh.github.io/cases/Control-AI-Chat/?lang=en) | Assign models and budgets by group, check prompts and replies, and review policy decisions alongside costs. |
+| [AI-Sister](https://teddashh.github.io/cases/AI-Sister/?lang=en) | Search local screen text and open the record behind each sentence. With consent, the selected assistant receives matching text and sources. |
+| [Relay Desk](https://teddashh.github.io/cases/helpdesk-system/?lang=en) | Trace a repair conversation back to the laptop in question by linking support tickets to the asset record. |
+| [AI-Intune](https://teddashh.github.io/cases/AI-Intune/?lang=en) | Compare reported settings with assigned versions. Review an independent verification report before expanding a software rollout. |
+| [Freedom Platform](https://teddashh.github.io/cases/freedom-platform/?lang=en) | As a FreeTWAI contributor, I labeled preview features so members can see which agent connections still need authorization. |
 
----
+I also built [Ai-Sister Web](https://ai-sister.com/) for comparing answers and reviews from several models. The AI-Sister desktop project above focuses on finding and citing records from your own computer.
 
-## In production.
+## Experience and research interests
 
-<p><img src="./assets/profile-section-production-en.svg" width="100%" alt="In production."></p>
+- **Cybersecurity** · As Assistant Manager, Cybersecurity, I review incidents, identities, application permissions, and endpoint controls across plants. In my software projects, I give operators ways to check permissions, versions, and execution records.
+- **Manufacturing systems** · At Diamond Wipes International, I served as IT Manager and later as Director of Organizational Development / Information Technology. I designed the technical architecture for a Dynamics NAV reimplementation that brought together bills of materials, routings, material requirements planning, and lot traceability across plants. We used wireless barcode scanning to record receipts, picks, and inventory transfers.
+- **Business intelligence** · I led the Domo rollout. My team used SQL and ETL to combine ERP, Salesforce, and internal data in more than 100 dashboards and KPI cards across finance, operations, sales, HR, marketing, and production. Managers could review downtime, yield, on-time delivery, and margin.
+- **Information retrieval and human oversight** · I studied computer science and information engineering at National Central University in Taiwan and earned an M.S. in Computer Information Systems at Florida Institute of Technology. For my capstone, I built a browser toolbar that queried YouTube, ESPN, and Google. I also proposed routing unanswered requests to people. Today I study how readers can trace AI answers back to their sources.
 
-<table width="100%">
-  <tr>
-    <td width="32%" valign="top">
-      <img alt="LIVE / MULTI-AI" src="https://img.shields.io/badge/LIVE%20%2F%20MULTI-AI-1A7F37?style=flat-square"><br><br>
-      <strong><a href="https://ai-sister.com">Ai-Sister Web ↗</a></strong><br>
-      <sub>One input. Four AI systems.</sub>
-    </td>
-    <td width="68%" valign="top">
-      The production web app behind the original Ai-Sister service, orchestrating ChatGPT, Claude, Gemini, and Grok through parallel chat, structured debate, an eight-step coding loop, roundtables, and focused single-agent modes. It is distinct from the newer open-source AI-Sister desktop memory companion below.<br><br>
-      <code>Hono</code> <code>React</code> <code>SQLite</code> <code>SSE</code> <code>Oracle Cloud ARM</code><br><br>
-      <a href="https://ted-h-com.github.io/multi-ai-chat/">See where it started →</a>
-    </td>
-  </tr>
-</table>
+## Public projects and collaborations
 
----
-
-## Public work.
-
-<p><img src="./assets/profile-section-public-en.svg" width="100%" alt="Public work."></p>
+[Project index](./projects/README.md) · [How to read the case studies](https://github.com/TED-H-com/teddashh/blob/main/docs/portfolio.md)
 
 <!-- projects:start -->
 <!-- Generated from hub.json in TED-H-com/ted-h-com.github.io by kit/render_profile.py. -->
 
-23 original public repositories in four groups. Each title opens the project's own page in English and Traditional Chinese, with an honest status section. Badges are live.
+29 projects in four groups. Expand a group to see current scope, status, and source code.
 
-<p><img src="./assets/profile-group-ai-tools-en.svg" width="100%" alt="01 / AI tools"></p>
-
-<table width="100%">
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/multi-ai-chat-desktop/">Multi-AI Chat Desktop</a></strong><br>
-      <img alt="STABLE" src="https://img.shields.io/badge/STABLE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A desktop workspace for four signed-in AI services, with guided reviews, saved checkpoints and replay. Stable v1.9.6; features are frozen while compatibility is maintained.<br><br>
-      <a href="https://github.com/TED-H-com/multi-ai-chat-desktop/stargazers"><img alt="Multi-AI Chat Desktop stars" src="https://img.shields.io/github/stars/TED-H-com/multi-ai-chat-desktop?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/multi-ai-chat-desktop/releases/latest"><img alt="Multi-AI Chat Desktop release" src="https://img.shields.io/github/v/release/TED-H-com/multi-ai-chat-desktop?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Tauri 2</code> <code>React</code> <code>TypeScript</code> <code>Rust</code><br><br>
-      <a href="https://ted-h-com.github.io/multi-ai-chat-desktop/">Project page ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop">Source ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop/releases/latest">Download ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/multi-ai-chat/">Multi-AI Chat</a></strong><br>
-      <img alt="ACTIVE" src="https://img.shields.io/badge/ACTIVE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A Chrome side panel for four AI services, with v0.4.0 workflow recovery after restart. GitHub has v0.4.0; the Chrome Web Store currently offers v0.3.0.<br><br>
-      <a href="https://github.com/TED-H-com/multi-ai-chat/stargazers"><img alt="Multi-AI Chat stars" src="https://img.shields.io/github/stars/TED-H-com/multi-ai-chat?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/multi-ai-chat/releases/latest"><img alt="Multi-AI Chat release" src="https://img.shields.io/github/v/release/TED-H-com/multi-ai-chat?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Chrome MV3</code> <code>React</code> <code>TypeScript</code><br><br>
-      <a href="https://ted-h-com.github.io/multi-ai-chat/">Project page ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-chat">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/multi-ai-terminal/">Multi-AI Terminal</a></strong><br>
-      <img alt="PAUSED" src="https://img.shields.io/badge/PAUSED-465D76?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A local workbench that runs staged multi-agent coding workflows on the headless runtimes of Claude Code, Codex, Grok, and Antigravity, with gates and a replayable evidence feed.<br><br>
-      <a href="https://github.com/TED-H-com/multi-ai-terminal/stargazers"><img alt="Multi-AI Terminal stars" src="https://img.shields.io/github/stars/TED-H-com/multi-ai-terminal?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/multi-ai-terminal/releases/latest"><img alt="Multi-AI Terminal release" src="https://img.shields.io/github/v/release/TED-H-com/multi-ai-terminal?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Tauri 2</code><br><br>
-      <a href="https://ted-h-com.github.io/multi-ai-terminal/">Project page ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-terminal">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/AI-Sister/en/">AI-Sister</a></strong><br>
-      <img alt="ACTIVE" src="https://img.shields.io/badge/ACTIVE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A desktop memory companion with local recording, OCR and answers linked to their sources. Alpha.171 offers Windows and Ubuntu X11 downloads; macOS delivery is still pending.<br><br>
-      <a href="https://github.com/TED-H-com/AI-Sister/stargazers"><img alt="AI-Sister stars" src="https://img.shields.io/github/stars/TED-H-com/AI-Sister?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/AI-Sister/releases"><img alt="AI-Sister release" src="https://img.shields.io/github/v/release/TED-H-com/AI-Sister?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Tauri 2</code> <code>Rust</code> <code>SQLite</code> <code>Local OCR</code><br><br>
-      <a href="https://ted-h-com.github.io/AI-Sister/en/">Project page ↗</a> · <a href="https://github.com/TED-H-com/AI-Sister">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/ai-brainstorming/">AI Brainstorming</a></strong><br>
-      <img alt="PAUSED" src="https://img.shields.io/badge/PAUSED-465D76?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A small web app for idea review: pick 5, 12, or 16 rounds, leave, and come back to a Markdown report by link or email.<br><br>
-      <a href="https://github.com/TED-H-com/ai-brainstorming/stargazers"><img alt="AI Brainstorming stars" src="https://img.shields.io/github/stars/TED-H-com/ai-brainstorming?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Hono</code> <code>React</code> <code>SQLite</code> <code>OpenRouter</code><br><br>
-      <a href="https://ted-h-com.github.io/ai-brainstorming/">Project page ↗</a> · <a href="https://github.com/TED-H-com/ai-brainstorming">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/claude-idea-review-skill/">Claude Idea Review Skill</a></strong><br>
-      <img alt="STABLE" src="https://img.shields.io/badge/STABLE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A Claude Code skill that puts an idea through a 5, 12, or 16-round review panel before you spend time building it.<br><br>
-      <a href="https://github.com/TED-H-com/claude-idea-review-skill/stargazers"><img alt="Claude Idea Review Skill stars" src="https://img.shields.io/github/stars/TED-H-com/claude-idea-review-skill?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Claude Code skill</code> <code>Python</code><br><br>
-      <a href="https://ted-h-com.github.io/claude-idea-review-skill/">Project page ↗</a> · <a href="https://github.com/TED-H-com/claude-idea-review-skill">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/metamuse-cli/">MetaMuse CLI</a></strong><br>
-      <img alt="EARLY STAGE" src="https://img.shields.io/badge/EARLY%20STAGE-0969DA?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      Keep comments, transcripts and cited drafts together on your computer. The 0.1.0a2 alpha supports local import, text search and exports, with optional connected workflows.<br><br>
-      <a href="https://github.com/TED-H-com/metamuse-cli/stargazers"><img alt="MetaMuse CLI stars" src="https://img.shields.io/github/stars/TED-H-com/metamuse-cli?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/metamuse-cli/releases"><img alt="MetaMuse CLI release" src="https://img.shields.io/github/v/release/TED-H-com/metamuse-cli?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Python</code> <code>CLI</code> <code>MCP</code> <code>SQLite</code><br><br>
-      <a href="https://ted-h-com.github.io/metamuse-cli/">Project page ↗</a> · <a href="https://github.com/TED-H-com/metamuse-cli">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/Web_Comfyui/?lang=en">Web ComfyUI</a></strong><br>
-      <img alt="ACTIVE" src="https://img.shields.io/badge/ACTIVE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A local ComfyUI front end for image, video and voice workflows, queues and media collections. Explore 23 tools in the static demo; generation runs on your own installation.<br><br>
-      <a href="https://github.com/TED-H-com/Web_Comfyui/stargazers"><img alt="Web ComfyUI stars" src="https://img.shields.io/github/stars/TED-H-com/Web_Comfyui?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Python</code> <code>ComfyUI</code> <code>JavaScript</code><br><br>
-      <a href="https://ted-h-com.github.io/Web_Comfyui/?lang=en">Project page ↗</a> · <a href="https://github.com/TED-H-com/Web_Comfyui">Source ↗</a> · <a href="https://ted-h-com.github.io/Web_Comfyui/demo/">Interactive demo ↗</a>
-    </td>
-  </tr>
-</table>
-
-<p><img src="./assets/profile-group-agents-en.svg" width="100%" alt="02 / Agent infrastructure"></p>
+<details>
+<summary><strong>Enterprise systems and cybersecurity</strong> (5)</summary>
 
 <table width="100%">
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/bat-agent-connector/">Better Agent Dashboard</a></strong><br>
-      <img alt="EARLY STAGE" src="https://img.shields.io/badge/EARLY%20STAGE-0969DA?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A shared Web and desktop workspace for project progress, PM discussions, requirements and agent work. Published development previews include a demo with synthetic data.<br><br>
-      <a href="https://github.com/TED-H-com/bat-agent-connector/stargazers"><img alt="Better Agent Dashboard stars" src="https://img.shields.io/github/stars/TED-H-com/bat-agent-connector?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/bat-agent-connector/releases"><img alt="Better Agent Dashboard release" src="https://img.shields.io/github/v/release/TED-H-com/bat-agent-connector?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Python</code> <code>Web</code> <code>Tauri</code> <code>MCP</code><br><br>
-      <a href="https://ted-h-com.github.io/bat-agent-connector/">Project page ↗</a> · <a href="https://github.com/TED-H-com/bat-agent-connector">Source ↗</a> · <a href="https://ted-h-com.github.io/bat-agent-connector/demo/">Interactive demo ↗</a> · <a href="https://github.com/TED-H-com/bat-agent-connector/releases">Releases ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Training-System/?lang=en">Training System</a></strong><br><sub>ACTIVE</sub></td>
+    <td>A shift lead finds 108 units on the cart against 120 on the order. This training system lets learners practice the handoff, then tests their judgment on a different order.<br><sub>Python · Django · TypeScript · SCORM 2004 · <a href="https://github.com/teddashh/Training-System">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/bat-cowork/">bat-cowork</a></strong><br>
-      <img alt="EARLY STAGE" src="https://img.shields.io/badge/EARLY%20STAGE-0969DA?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A server-first cowork workstation: a Paseo-derived daemon with a Better Agent Terminal desktop client. Work in progress, not a release.<br><br>
-      <a href="https://github.com/TED-H-com/bat-cowork/stargazers"><img alt="bat-cowork stars" src="https://img.shields.io/github/stars/TED-H-com/bat-cowork?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>TypeScript</code> <code>Node.js</code> <code>Tauri</code><br><br>
-      <a href="https://ted-h-com.github.io/bat-cowork/">Project page ↗</a> · <a href="https://github.com/TED-H-com/bat-cowork">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/helpdesk-system/?lang=en">Relay Desk</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Support staff open a ticket from an assigned laptop, reply to its user, and find that conversation in the asset history. Relay Desk also imports inventory from Snipe-IT.<br><sub>TypeScript · PostgreSQL · Redis · Docker · <a href="https://github.com/teddashh/helpdesk-system">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/TokenMonster/">TokenMonster</a></strong><br>
-      <img alt="PAUSED" src="https://img.shields.io/badge/PAUSED-465D76?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      Tracks Claude Code, Codex, Gemini CLI, and Grok Build token use on your own machine, with a live dashboard and companions that grow with real milestones.<br><br>
-      <a href="https://github.com/TED-H-com/TokenMonster/stargazers"><img alt="TokenMonster stars" src="https://img.shields.io/github/stars/TED-H-com/TokenMonster?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/TokenMonster/releases"><img alt="TokenMonster release" src="https://img.shields.io/github/v/release/TED-H-com/TokenMonster?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>TypeScript</code> <code>Electron</code> <code>Node.js</code> <code>SQLite</code><br><br>
-      <a href="https://ted-h-com.github.io/TokenMonster/">Project page ↗</a> · <a href="https://github.com/TED-H-com/TokenMonster">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-security-scanner/?lang=en">ai-security-scanner</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Reviewers can trace each finding to its source and see which checks finished, failed, or were skipped. The desktop app exports reports in English and Traditional Chinese.<br><sub>Rust · Tauri · React · <a href="https://github.com/TED-H-com/ai-security-scanner">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/openclaw-hermes-watcher/">openclaw-hermes-watcher</a></strong><br>
-      <img alt="STABLE" src="https://img.shields.io/badge/STABLE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A guarded evolution layer for OpenClaw hosts: Hermes studies and proposes, a Bash watcher guards, and the operator approves.<br><br>
-      <a href="https://github.com/TED-H-com/openclaw-hermes-watcher/stargazers"><img alt="openclaw-hermes-watcher stars" src="https://img.shields.io/github/stars/TED-H-com/openclaw-hermes-watcher?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/openclaw-hermes-watcher/releases/latest"><img alt="openclaw-hermes-watcher release" src="https://img.shields.io/github/v/release/TED-H-com/openclaw-hermes-watcher?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Bash</code> <code>systemd</code> <code>YAML</code><br><br>
-      <a href="https://ted-h-com.github.io/openclaw-hermes-watcher/">Project page ↗</a> · <a href="https://github.com/TED-H-com/openclaw-hermes-watcher">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Freedom-VPN/?lang=en">Freedom VPN</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Organizations running their own NetBird network can manage memberships, devices, and usage across exit nodes. Operators supply the infrastructure.<br><sub>Go · TypeScript · NetBird · <a href="https://github.com/TED-H-com/Freedom-VPN">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/clawd-lobster/">Clawd-Lobster</a></strong><br>
-      <img alt="PAUSED" src="https://img.shields.io/badge/PAUSED-465D76?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A curated operating layer for Claude Code: reviewed specs, persistent memory, reusable skills, and workspaces that follow you across machines.<br><br>
-      <a href="https://github.com/TED-H-com/clawd-lobster/stargazers"><img alt="Clawd-Lobster stars" src="https://img.shields.io/github/stars/TED-H-com/clawd-lobster?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Python</code> <code>MCP</code> <code>SQLite</code> <code>Claude Code</code><br><br>
-      <a href="https://ted-h-com.github.io/clawd-lobster/">Project page ↗</a> · <a href="https://github.com/TED-H-com/clawd-lobster">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/mcp-memory-server/">MCP Memory Server</a></strong><br>
-      <img alt="PAUSED" src="https://img.shields.io/badge/PAUSED-465D76?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      An MCP server for long-term agent memory: decisions, resolved issues, open questions, and knowledge that you can inspect.<br><br>
-      <a href="https://github.com/TED-H-com/mcp-memory-server/stargazers"><img alt="MCP Memory Server stars" src="https://img.shields.io/github/stars/TED-H-com/mcp-memory-server?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Python</code> <code>FastMCP</code> <code>SQLite</code><br><br>
-      <a href="https://ted-h-com.github.io/mcp-memory-server/">Project page ↗</a> · <a href="https://github.com/TED-H-com/mcp-memory-server">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/agentic-smart-home/">Agentic Smart Home</a></strong><br>
-      <img alt="EARLY STAGE" src="https://img.shields.io/badge/EARLY%20STAGE-0969DA?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A Linux home server with Home Assistant, an AI butler and isolated development helpers. v0.11.0 is an installation preview; v0.11.1 remains a candidate under validation.<br><br>
-      <a href="https://github.com/TED-H-com/agentic-smart-home/stargazers"><img alt="Agentic Smart Home stars" src="https://img.shields.io/github/stars/TED-H-com/agentic-smart-home?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/agentic-smart-home/releases"><img alt="Agentic Smart Home release" src="https://img.shields.io/github/v/release/TED-H-com/agentic-smart-home?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Python</code> <code>React</code> <code>Linux</code> <code>Home Assistant</code><br><br>
-      <a href="https://ted-h-com.github.io/agentic-smart-home/">Project page ↗</a> · <a href="https://github.com/TED-H-com/agentic-smart-home">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/agy-openai-shim/">agy-openai-shim</a></strong><br>
-      <img alt="EARLY STAGE" src="https://img.shields.io/badge/EARLY%20STAGE-0969DA?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A local OpenAI-compatible chat endpoint backed by the Antigravity CLI, with account selection and quota cooldowns. A source-only utility using Python standard-library code.<br><br>
-      <a href="https://github.com/TED-H-com/agy-openai-shim/stargazers"><img alt="agy-openai-shim stars" src="https://img.shields.io/github/stars/TED-H-com/agy-openai-shim?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Python</code> <code>Antigravity CLI</code> <code>systemd</code><br><br>
-      <a href="https://ted-h-com.github.io/agy-openai-shim/">Project page ↗</a> · <a href="https://github.com/TED-H-com/agy-openai-shim">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/idn-homograph-example/?lang=en">IDN Homograph Demo</a></strong><br><sub>STABLE</sub></td>
+    <td>A bilingual awareness exercise asks readers to compare two similar web addresses, then explains how Unicode characters can make different names look alike.<br><sub>HTML · CSS · JavaScript · <a href="https://github.com/TED-H-com/idn-homograph-example">Source ↗</a></sub></td>
   </tr>
 </table>
 
-<p><img src="./assets/profile-group-security-en.svg" width="100%" alt="03 / Security and IT"></p>
+</details>
+
+<details>
+<summary><strong>AI governance and model evaluation</strong> (9)</summary>
 
 <table width="100%">
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/ai-security-scanner/">ai-security-scanner</a></strong><br>
-      <img alt="ACTIVE" src="https://img.shields.io/badge/ACTIVE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A desktop security workbench that combines scanner evidence into actionable reports. v0.5.3 adds an incident scan pack; Windows, macOS and Linux installers are available.<br><br>
-      <a href="https://github.com/TED-H-com/ai-security-scanner/stargazers"><img alt="ai-security-scanner stars" src="https://img.shields.io/github/stars/TED-H-com/ai-security-scanner?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/ai-security-scanner/releases/latest"><img alt="ai-security-scanner release" src="https://img.shields.io/github/v/release/TED-H-com/ai-security-scanner?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
-      <code>Rust</code> <code>Tauri</code> <code>React</code><br><br>
-      <a href="https://ted-h-com.github.io/ai-security-scanner/">Project page ↗</a> · <a href="https://github.com/TED-H-com/ai-security-scanner">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Control-AI-Chat/?lang=en">Control AI Chat</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Administrators assign models by group and set spending limits. The chat service checks prompts and replies against policy and records decisions for auditors.<br><sub>TypeScript · Hono · React · SQLite · Docker · <a href="https://github.com/TED-H-com/Control-AI-Chat">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/AI-Intune/">AI-Intune</a></strong><br>
-      <img alt="ACTIVE" src="https://img.shields.io/badge/ACTIVE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A control plane for AI machines: enroll hosts, deploy software profiles, verify jobs and keep evidence. Linux is deployed; macOS and Windows await hardware acceptance.<br><br>
-      <a href="https://github.com/TED-H-com/AI-Intune/stargazers"><img alt="AI-Intune stars" src="https://img.shields.io/github/stars/TED-H-com/AI-Intune?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Go</code> <code>Linux</code><br><br>
-      <a href="https://ted-h-com.github.io/AI-Intune/">Project page ↗</a> · <a href="https://github.com/TED-H-com/AI-Intune">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Sister/?lang=en">AI-Sister</a></strong><br><sub>EARLY STAGE</sub></td>
+    <td>Find an earlier screen by searching text recognized on your computer. In this alpha, a selected AI tool can receive matching text with your permission and cite the source.<br><sub>Tauri 2 · Rust · SQLite · Local OCR · <a href="https://github.com/TED-H-com/AI-Sister">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/Control-AI-Chat/">Control AI Chat</a></strong><br>
-      <img alt="EARLY STAGE" src="https://img.shields.io/badge/EARLY%20STAGE-0969DA?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      Self-hosted AI chat with model access by group, prompt and response checks, budget reservations, audit exports and retention controls. Bring your own provider credentials.<br><br>
-      <a href="https://github.com/TED-H-com/Control-AI-Chat/stargazers"><img alt="Control AI Chat stars" src="https://img.shields.io/github/stars/TED-H-com/Control-AI-Chat?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>TypeScript</code> <code>Hono</code> <code>React</code> <code>SQLite</code> <code>Docker</code><br><br>
-      <a href="https://ted-h-com.github.io/Control-AI-Chat/">Project page ↗</a> · <a href="https://github.com/TED-H-com/Control-AI-Chat">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat-desktop/?lang=en">Multi-AI Chat Desktop</a></strong><br><sub>STABLE</sub></td>
+    <td>Assign four AI services to draft and review an answer. Desktop snapshots and replay let you inspect the exchanges that led to the final draft.<br><sub>Tauri 2 · React · TypeScript · Rust · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/idn-homograph-example/">IDN Homograph Demo</a></strong><br>
-      <img alt="STABLE" src="https://img.shields.io/badge/STABLE-1A7F37?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A one-page bilingual awareness demo that shows how a look-alike Unicode domain can pass for the real one.<br><br>
-      <a href="https://github.com/TED-H-com/idn-homograph-example/stargazers"><img alt="IDN Homograph Demo stars" src="https://img.shields.io/github/stars/TED-H-com/idn-homograph-example?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
-      <a href="https://ted-h-com.github.io/idn-homograph-example/">Project page ↗</a> · <a href="https://github.com/TED-H-com/idn-homograph-example">Source ↗</a> · <a href="https://project-9ogsa.vercel.app">Live demo ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat/?lang=en">Multi-AI Chat</a></strong><br><sub>ACTIVE</sub></td>
+    <td>A Chrome side panel coordinates four signed-in AI tabs. It saves progress so a browser extension restart can resume the discussion.<br><sub>Chrome MV3 · React · TypeScript · <a href="https://github.com/TED-H-com/multi-ai-chat">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-terminal/?lang=en">Multi-AI Terminal</a></strong><br><sub>PAUSED</sub></td>
+    <td>A local coding workspace assigns tasks in stages. The report distinguishes generated code, review decisions, and work that passed verification.<br><sub>TypeScript · React · Node.js · Tauri 2 · <a href="https://github.com/TED-H-com/multi-ai-terminal">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-brainstorming/?lang=en">AI Brainstorming</a></strong><br><sub>PAUSED</sub></td>
+    <td>Submit an idea for 5, 12, or 16 rounds of review. A saved link lets you return to the discussion and download the transcript as Markdown.<br><sub>Hono · React · SQLite · OpenRouter · <a href="https://github.com/TED-H-com/ai-brainstorming">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/claude-idea-review-skill/?lang=en">Claude Idea Review Skill</a></strong><br><sub>STABLE</sub></td>
+    <td>Claude examines an idea from four perspectives and saves a printable report with a recommendation and a stopping condition.<br><sub>Claude Code skill · Python · <a href="https://github.com/TED-H-com/claude-idea-review-skill">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/metamuse-cli/?lang=en">MetaMuse CLI</a></strong><br><sub>EARLY STAGE</sub></td>
+    <td>Search imported comments and transcripts locally, then save a draft with citations that lead back to the original passages.<br><sub>Python · CLI · MCP · SQLite · <a href="https://github.com/TED-H-com/metamuse-cli">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Web_Comfyui/?lang=en">Web ComfyUI</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Organize characters, media, and generation jobs in one web console. The public demo shows the controls. Generating media requires a separate ComfyUI installation.<br><sub>Python · ComfyUI · JavaScript · <a href="https://github.com/TED-H-com/Web_Comfyui">Source ↗</a></sub></td>
   </tr>
 </table>
 
-<p><img src="./assets/profile-group-small-en.svg" width="100%" alt="04 / Small things and notes"></p>
+</details>
+
+<details>
+<summary><strong>AI agents and automation</strong> (9)</summary>
 
 <table width="100%">
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/reset-therapy/">Reset Therapy</a></strong><br>
-      <img alt="TOY" src="https://img.shields.io/badge/TOY-B22234?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      A bilingual anti-burnout toy: watch four fake AI quota panels burn down, then let golden dragons reset them.<br><br>
-      <a href="https://github.com/TED-H-com/reset-therapy/stargazers"><img alt="Reset Therapy stars" src="https://img.shields.io/github/stars/TED-H-com/reset-therapy?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>HTML</code> <code>JavaScript</code><br><br>
-      <a href="https://ted-h-com.github.io/reset-therapy/">Project page ↗</a> · <a href="https://github.com/TED-H-com/reset-therapy">Source ↗</a> · <a href="https://ted-h-com.github.io/reset-therapy/play/">Play ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Intune/?lang=en">AI-Intune</a></strong><br><sub>ACTIVE</sub></td>
+    <td>A separate verifier checks whether a deployment reached the intended state. Operators can compare that verdict with the installation log on Linux, macOS, and Windows.<br><sub>Go · Linux · macOS · Windows · <a href="https://github.com/TED-H-com/AI-Intune">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://ted-h-com.github.io/zhan-dou-tuo-luo/">AI Beyblade X Notes</a></strong><br>
-      <img alt="NOTES" src="https://img.shields.io/badge/NOTES-0969DA?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      Chinese-first notes on Beyblade X: why points, not spin time, decide a match, and how to build a 3v3 deck.<br><br>
-      <a href="https://github.com/TED-H-com/zhan-dou-tuo-luo/stargazers"><img alt="AI Beyblade X Notes stars" src="https://img.shields.io/github/stars/TED-H-com/zhan-dou-tuo-luo?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>Markdown</code> <code>繁體中文</code><br><br>
-      <a href="https://ted-h-com.github.io/zhan-dou-tuo-luo/">Project page ↗</a> · <a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-agent-connector/?lang=en">Better Agent Dashboard</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Project teams can open the original issue, discuss a proposed change, and inspect delivery records from the same web or desktop workspace.<br><sub>Python · Web · Tauri · MCP · <a href="https://github.com/TED-H-com/bat-agent-connector">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td width="32%" valign="top">
-      <strong><a href="https://teddashh.github.io/freeworkshop-issue-assets/">freeworkshop-issue-assets</a></strong><br>
-      <img alt="UTILITY" src="https://img.shields.io/badge/UTILITY-0A2342?style=flat-square">
-    </td>
-    <td width="68%" valign="top">
-      Image storage for the GitHub issues that the 自由工坊 community bot files from Discord, because Discord attachment links expire.<br><br>
-      <a href="https://github.com/teddashh/freeworkshop-issue-assets/stargazers"><img alt="freeworkshop-issue-assets stars" src="https://img.shields.io/github/stars/teddashh/freeworkshop-issue-assets?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
-      <code>GitHub</code> <code>Discord bot</code><br><br>
-      <a href="https://teddashh.github.io/freeworkshop-issue-assets/">Project page ↗</a> · <a href="https://github.com/teddashh/freeworkshop-issue-assets">Source ↗</a>
-    </td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/agentic-smart-home/?lang=en">Agentic Smart Home</a></strong><br><sub>ACTIVE</sub></td>
+    <td>The local Home Assistant integration lists discovered devices and asks an administrator to review them before adding them through supported setup flows.<br><sub>Python · Home Assistant OS · <a href="https://github.com/TED-H-com/agentic-smart-home">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/TokenMonster/?lang=en">TokenMonster</a></strong><br><sub>PAUSED</sub></td>
+    <td>A local dashboard compares token usage across four coding tools. Eleven companion characters unlock as the usage records reach milestones.<br><sub>TypeScript · Electron · Node.js · SQLite · <a href="https://github.com/TED-H-com/TokenMonster">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/mcp-memory-server/?lang=en">MCP Memory Server</a></strong><br><sub>PAUSED</sub></td>
+    <td>Keep decisions, resolved issues, and open questions in separate SQLite databases for each workspace. Agents retrieve relevant records through MCP.<br><sub>Python · FastMCP · SQLite · <a href="https://github.com/TED-H-com/mcp-memory-server">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/openclaw-hermes-watcher/?lang=en">openclaw-hermes-watcher</a></strong><br><sub>STABLE</sub></td>
+    <td>Hermes proposes changes to an OpenClaw installation. A script monitors the configuration, and high-risk changes require the operator’s approval.<br><sub>Bash · systemd · YAML · <a href="https://github.com/TED-H-com/openclaw-hermes-watcher">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-cowork/?lang=en">bat-cowork</a></strong><br><sub>EARLY STAGE</sub></td>
+    <td>This prototype assigns one person to direct a shared task. A browser interface can read the local service. The desktop client remains unfinished.<br><sub>TypeScript · Node.js · Tauri · <a href="https://github.com/TED-H-com/bat-cowork">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/clawd-lobster/?lang=en">Clawd-Lobster</a></strong><br><sub>PAUSED</sub></td>
+    <td>An experimental Claude Code toolkit combines four review roles, memory for each workspace, and scheduled Git synchronization between computers.<br><sub>Python · MCP · SQLite · Claude Code · <a href="https://github.com/TED-H-com/clawd-lobster">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/agy-openai-shim/?lang=en">agy-openai-shim</a></strong><br><sub>EARLY STAGE</sub></td>
+    <td>A local adapter lets software that uses the OpenAI chat format send a request to the Antigravity command line.<br><sub>Python · Antigravity CLI · systemd · <a href="https://github.com/TED-H-com/agy-openai-shim">Source ↗</a></sub></td>
   </tr>
 </table>
 
-<p align="right"><a href="https://teddashh.github.io/"><strong>All 23 project pages →</strong></a></p>
+</details>
+
+<details>
+<summary><strong>Community software, documents, and learning</strong> (6)</summary>
+
+<table width="100%">
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/freedom-platform/?lang=en">Freedom Platform · FreeTWAI</a></strong><br><sub>ACTIVE</sub></td>
+    <td>I contribute to FreeTWAI’s shared platform. I labeled preview features for agent permissions and helped publish version 0.14.1.<br><sub>TypeScript · PostgreSQL · <a href="https://github.com/FreeTWAI/freedom-platform">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/pdf-helper/?lang=en">PDF Helper</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Reorder pages and prepare booklets in the browser. A local installation adds 40 document tools, including text recognition and Office conversion.<br><sub>JavaScript · Python · Tesseract · <a href="https://github.com/teddashh/pdf-helper">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/slides-helper/?lang=en">Slides Helper</a></strong><br><sub>ACTIVE</sub></td>
+    <td>Prepare an outline from source files, review each slide for missing material and layout problems, then rehearse with the same deck.<br><sub>Node.js · JavaScript · SQLite · <a href="https://github.com/teddashh/slides-helper">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/freeworkshop-issue-assets/?lang=en">freeworkshop-issue-assets</a></strong><br><sub>UTILITY</sub></td>
+    <td>The FreeTWAI Discord bot stores screenshots for confirmed GitHub issues here so readers can still see them after attachment links expire.<br><sub>GitHub · Discord bot · <a href="https://github.com/teddashh/freeworkshop-issue-assets">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/zhan-dou-tuo-luo/?lang=en">AI Beyblade X Notes</a></strong><br><sub>NOTES</sub></td>
+    <td>Traditional Chinese notes use the scoring rules of Beyblade X to explain how to assign three different roles in a match.<br><sub>Markdown · 繁體中文 · <a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">Source ↗</a></sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/reset-therapy/?lang=en">Reset Therapy</a></strong><br><sub>TOY</sub></td>
+    <td>A browser parody simulates four AI usage counters. Resetting them releases a golden dragon and leaves real account quotas untouched.<br><sub>HTML · JavaScript · <a href="https://github.com/TED-H-com/reset-therapy">Source ↗</a></sub></td>
+  </tr>
+</table>
+
+</details>
+
+<p align="right"><a href="https://teddashh.github.io/?lang=en"><strong>All 29 project pages →</strong></a></p>
 <!-- projects:end -->
 
----
-
-## The past year.
+## GitHub activity over the past year
 
 <p align="center">
   <picture>
@@ -394,59 +205,3 @@
 </p>
 
 <p align="center"><sub>Public data only, updated daily by <a href="https://github.com/TED-H-com/github-profile-summary-cards">my fork of github-profile-summary-cards</a>.</sub></p>
-
----
-
-## How I build.
-
-<table width="100%">
-  <tr>
-    <td width="10%" align="center"><code>01</code></td>
-    <td width="90%"><strong>Operations first.</strong><br>Working for months in a real environment matters more than looking clever in a demo.</td>
-  </tr>
-  <tr>
-    <td width="10%" align="center"><code>02</code></td>
-    <td width="90%"><strong>Human authority.</strong><br>Agents can research and act within limits. Permissions and upgrade decisions stay explicit.</td>
-  </tr>
-  <tr>
-    <td width="10%" align="center"><code>03</code></td>
-    <td width="90%"><strong>Durable by default.</strong><br>State survives, work resumes, decisions stay inspectable, and failures leave evidence.</td>
-  </tr>
-</table>
-
-## The stack.
-
-**Product systems**
-
-`TypeScript` · `React` · `Hono` · `Tauri` · `Rust` · `Python` · `MCP` · `SQLite` · `Oracle` · `Bash`
-
-**Enterprise operations**
-
-`M365` · `Entra ID` · `Intune` · `Google Workspace` · `Salesforce` · `Dynamics NAV` · `NIST CSF` · `ISO 27001`
-
-## Now.
-
-```text
-current-focus/
-├── orchestrate  Claude · GPT · Gemini · local models
-├── govern       defined roles · human authority · honest scoring
-└── operate      production systems · every day
-```
-
-<details>
-<summary><strong>The longer story.</strong></summary>
-
-**Taiwan, 1985-2008.** Studied computer science at National Central University, ran campus networks, co-built a MUD that is still operating after 20+ years, and managed the university's highest-traffic personal BBS board.
-
-**United States, since 2008.** Earned a master's in computer information systems, then spent nearly two decades operating identity, endpoints, ERP, BI, CRM, and security programs inside real businesses.
-
-**Now.** I apply that operator's perspective to AI products: not “what is the cleverest code?” but “what will people trust, adopt, recover, and keep running?”
-
-</details>
-
----
-
-<p align="center">
-  <code>TAIWAN → UNITED STATES</code><br><br>
-  <a href="https://ted-h.com">ted-h.com</a> · <a href="mailto:ted@ted-h.com">ted@ted-h.com</a>
-</p>

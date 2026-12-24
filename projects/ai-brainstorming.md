@@ -4,14 +4,14 @@
 
 # AI Brainstorming
 
-This write-up moved to the project's own page: **[ted-h-com.github.io/ai-brainstorming](https://ted-h-com.github.io/ai-brainstorming/)**, in English and Traditional Chinese.
+[Case study](https://teddashh.github.io/cases/ai-brainstorming/?lang=en) · [Project site](https://ted-h-com.github.io/ai-brainstorming/?lang=en)
 
-[Source on GitHub](https://github.com/TED-H-com/ai-brainstorming) · [All projects](https://teddashh.github.io/) · [Profile](../README.md)
+[Source on GitHub](https://github.com/TED-H-com/ai-brainstorming) · [All projects](https://teddashh.github.io/?lang=en) · [Profile](../README.md)
 
 <a id="traditional-chinese"></a>
 
 ## AI Brainstorming
 
-這份介紹已經搬到專案自己的頁面：**[ted-h-com.github.io/ai-brainstorming](https://ted-h-com.github.io/ai-brainstorming/?lang=zh-TW)**，中英文都有。
+[案例介紹](https://teddashh.github.io/cases/ai-brainstorming/?lang=zh-TW) · [專案網站](https://ted-h-com.github.io/ai-brainstorming/?lang=zh-TW)
 
 [GitHub 原始碼](https://github.com/TED-H-com/ai-brainstorming) · [全部專案](https://teddashh.github.io/?lang=zh-TW) · [個人首頁](../README.zh-TW.md)
