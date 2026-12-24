@@ -16,19 +16,27 @@
 
 # Ted Huang
 
-I’m an assistant manager in cybersecurity for a manufacturer. I review incidents across plants and assess application permissions in Microsoft Entra ID. A similar question comes up in my own software projects. **What evidence would you need before letting an AI agent take the next step?**
+I work in cybersecurity across manufacturing sites and build AI software independently. **When an agent says a software update worked, what would convince you?** I want to compare the change we authorized with what another machine can verify.
+
+I started in 2003, taking product photos and setting up payments for an online music store. Since then I’ve worked on the systems behind an order, from a salesperson’s forecast to the manufacturing plan, shipment and financial records.
 
 [Career and selected work](https://teddashh.github.io/experience/?lang=en) · [Website](https://www.ted-h.com/) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [Email](mailto:ted@ted-h.com)
 
-## From the first IT hire to Director of Organizational Development / Information Technology
+## Manufacturing systems and IT leadership
 
-I joined Diamond Wipes International in 2010 as its first dedicated IT employee, supporting two plants and about 100 office users. I later supervised a team of four supporting three plants and 150 users. As IT and systems manager, I led the technical design of a multi-plant ERP implementation. In late 2017 my responsibilities expanded to include performance measures for board meetings, the marketing team and three brand websites.
+I joined Diamond Wipes International in 2010 as its first dedicated IT employee, supporting two plants and about 100 office users. I went on to supervise four staff serving three plants and 150 users. As IT manager I led the technical design of our ERP. As Director - IT & Organization Development, I advised the owners on technology investments, established measures for board reviews and oversaw marketing and three brand websites.
 
-**Two plants can make the same product differently.** When we reimplemented [Microsoft Dynamics NAV](https://teddashh.github.io/experience/?lang=en#nav), our project manager, an industrial engineer, helped me map the materials and operations at each site. We set up plant-specific bills of materials and routings, supported lot holds and recall tracing, and preserved ledger entries dating back to 2007.
+**Could both plants fill the same order?** When we reimplemented [Microsoft Dynamics NAV](https://teddashh.github.io/experience/?lang=en#nav), I worked with our project manager, an industrial engineer, to map how each plant made the product. We set up plant-specific bills of materials and routings, supported lot holds and recall tracing, and preserved ledger entries dating back to 2007. I also sponsored the [Salesforce program](https://teddashh.github.io/experience/?lang=en#salesforce) that connected sales, service, marketing, production and quality control.
 
-**Machine records and management reports serve different decisions.** I helped build [EUMS](https://teddashh.github.io/experience/?lang=en#eums), which collected readings from over 100 packaging and filling machines in SQL Server and automated daily equipment effectiveness reports. In a separate [Domo](https://teddashh.github.io/experience/?lang=en#domo) rollout across six departments, I led a team that narrowed more than 500 candidate measures to fewer than 100. Executives could examine production, delivery and margins together. The reports also supported corporate due diligence.
+**What should the board see?** I helped build [EUMS](https://teddashh.github.io/experience/?lang=en#eums), which captured readings from over 100 machines in SQL Server and automated daily equipment effectiveness reports. In a separate [Domo rollout](https://teddashh.github.io/experience/?lang=en#domo), I led six departments in choosing fewer than 100 measures from more than 500 proposals. We used them in over 100 dashboards and KPI cards so executives could compare yield, delivery and margins. The reports also supported corporate due diligence.
 
-[Salesforce program](https://teddashh.github.io/experience/?lang=en#salesforce) · [New plant](https://teddashh.github.io/experience/?lang=en#plant) · [Warehouse barcodes](https://teddashh.github.io/experience/?lang=en#warehouse) · [Email migration](https://teddashh.github.io/experience/?lang=en#collaboration)
+[New plant](https://teddashh.github.io/experience/?lang=en#plant) · [Warehouse barcodes](https://teddashh.github.io/experience/?lang=en#warehouse) · [Email migration](https://teddashh.github.io/experience/?lang=en#collaboration)
+
+## From consulting to cross-site cybersecurity
+
+I co-founded [OHANATMR](https://teddashh.github.io/experience/?lang=en#ohana) and advised small and midsize businesses on ERP, CRM and secure cloud migrations. I returned to manufacturing in 2021. I wrote a security gap assessment, helped introduce a [SIEM platform](https://teddashh.github.io/experience/?lang=en#enterprise-it) and checked that expected logs arrived. After we introduced Microsoft Intune, I compared enrollment records with the users we intended to cover.
+
+As Assistant Manager, Cybersecurity, I review incidents and application permissions in Microsoft Entra ID. I also [compare Microsoft 365 collaboration options](https://teddashh.github.io/experience/?lang=en#cross-plant) for sites with separate administrators. The person approving access needs to know what an application can actually read or change. That question shapes the tools I build outside work.
 
 ## Three projects you can inspect
 

@@ -16,19 +16,27 @@
 
 # Ted Huang
 
-我現任製造業資安副理，負責跨廠資安事件研判，也審查 Microsoft Entra ID 的應用程式權限。工作之餘，我自己開發軟體，常會問自己，**要讓 AI 代理程式繼續執行下一步，負責放行的人得先看到什麼證據？**
+我在製造業負責跨廠資安，也獨立開發 AI 軟體。**代理程式說軟體已經更新了，怎麼確認下一批電腦也能放心更新？** 我希望管理員看得到當初核准的變更，也能拿另一台主機獨立查到的結果來比對。
+
+2003 年，我架站賣樂器，自己拍商品照、設定付款方式。後來進入製造業，一張訂單從業務預測、生產排程、出貨到入帳，背後的資訊系統都成了我負責的範圍。
 
 [職涯與代表案例](https://teddashh.github.io/experience/?lang=zh-TW) · [個人網站](https://www.ted-h.com/zh_TW) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [聯絡我](mailto:ted@ted-h.com)
 
 ## 從第一位專職資訊人員到組織發展與資訊技術主管
 
-2010 年加入 Diamond Wipes International 時，我一個人支援兩座工廠、約 100 位辦公室使用者。後來成為資訊督導，我帶領四名同仁，服務範圍擴到三座廠、150 人。接任資訊與系統經理後，我負責跨廠 ERP 的技術架構。2017 年底接手組織發展與資訊技術工作，職責也擴及董事會的績效指標、行銷團隊和三個品牌網站。
+2010 年加入 Diamond Wipes International 時，我一個人支援兩座工廠、約 100 位辦公室使用者。升任資訊督導後，我帶領四名同仁，服務範圍擴到三座廠、150 人。擔任資訊與系統經理期間，我主導跨廠 ERP 的技術架構。2017 年底接手組織發展與資訊技術工作後，我向業主提出資訊投資建議，建立董事會檢視的績效指標，也負責行銷團隊和三個品牌網站。
 
-**同一項產品，兩座工廠的做法可以不同。** 重新導入 [Microsoft Dynamics NAV](https://teddashh.github.io/experience/?lang=zh-TW#nav) 時，我和具工業工程背景的專案經理從各廠的用料、加工順序著手，讓生產排程反映各廠實況。團隊也把批號追溯、暫停放行和召回納入作業流程，並保留 2007 年以來的總帳明細。
+**同一張訂單，換一座廠也能做嗎？** 重新導入 [Microsoft Dynamics NAV](https://teddashh.github.io/experience/?lang=zh-TW#nav) 時，我和具工業工程背景的專案經理一起梳理各廠的用料和製程。團隊依廠別建立物料清單與製程路線，支援批號暫停放行與召回追溯，也保留了 2007 年以來的總帳明細。我還擔任 [Salesforce 專案發起人](https://teddashh.github.io/experience/?lang=zh-TW#salesforce)，協調業務、客服、行銷、生產與品管五個部門。
 
-**機台紀錄和經營指標，各有不同用途。** 我參與開發的 [EUMS](https://teddashh.github.io/experience/?lang=zh-TW#eums) 將 100 多台包裝機和充填機的資料寫入 SQL Server，自動產出設備綜合效率日報。另一次，我主導六個部門導入 [Domo](https://teddashh.github.io/experience/?lang=zh-TW#domo)，和團隊從 500 多項候選指標選出不到 100 項。這些報表讓經營團隊能同時檢視生產、交期與毛利，也用於企業盡職調查。
+**到了董事會，該看哪些數字？** 我參與開發的 [EUMS](https://teddashh.github.io/experience/?lang=zh-TW#eums) 把 100 多台機器的資料寫入 SQL Server，自動產生設備綜合效率日報。另一項工作是主導六個部門導入 [Domo](https://teddashh.github.io/experience/?lang=zh-TW#domo)。我們從 500 多項候選指標選出不到 100 項，依使用情境製作共 100 多份儀表板與指標卡，讓經營團隊能對照良率、交期與毛利。這些報表也用在企業盡職調查。
 
-[Salesforce 跨部門導入](https://teddashh.github.io/experience/?lang=zh-TW#salesforce) · [新廠建置](https://teddashh.github.io/experience/?lang=zh-TW#plant) · [倉儲條碼](https://teddashh.github.io/experience/?lang=zh-TW#warehouse) · [企業郵件移轉](https://teddashh.github.io/experience/?lang=zh-TW#collaboration)
+[新廠建置](https://teddashh.github.io/experience/?lang=zh-TW#plant) · [倉儲條碼](https://teddashh.github.io/experience/?lang=zh-TW#warehouse) · [企業郵件移轉](https://teddashh.github.io/experience/?lang=zh-TW#collaboration)
+
+## 從中小企業顧問到跨廠資安
+
+我共同創辦 [OHANATMR](https://teddashh.github.io/experience/?lang=zh-TW#ohana)，協助中小企業導入 ERP、CRM，規劃雲端移轉與資安。2021 年回到製造業後，我撰寫資安差距分析，參與導入 [SIEM](https://teddashh.github.io/experience/?lang=zh-TW#enterprise-it)，上線後核對預期收到的日誌是否真的進了系統。團隊導入 Microsoft Intune 後，我也逐項比對應納管名單和實際註冊紀錄。
+
+我現任資安副理，負責跨廠事件研判、Microsoft Entra ID 應用程式授權審查，也為各廠比較 [Microsoft 365 協作方案](https://teddashh.github.io/experience/?lang=zh-TW#cross-plant)。核准一項授權前，得知道程式可以讀取或修改哪些資料。這也是我自己開發 AI 工具時，想讓使用者看清楚的事。
 
 ## 三件獨立開發的作品
 
