@@ -1,36 +1,44 @@
-**English** · [繁體中文](./README.zh-TW.md)
+<a id="english"></a>
 
-<img src="./assets/profile-cover.svg" width="100%" alt="">
+<p align="right">
+  <strong>English</strong> · <a href="./README.zh-TW.md">繁體中文</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-dark.svg">
+    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg">
+    <img src="./assets/profile-hero-light.svg" width="100%" alt="Ted Huang · Enterprise systems and applied AI">
+  </picture>
+</p>
 
 # Ted Huang
 
-**Enterprise IT, manufacturing systems, cybersecurity, and applied AI**
+As Assistant Manager for Cybersecurity at a manufacturing company, I review incidents across plants and assess application permissions in Microsoft Entra ID. When I build my own software, I ask a related question. **What evidence would you need before letting an AI agent take the next step?**
 
-When a production line stopped, supervisors needed to know which machine stopped, for how long, and what that meant for output. My team and I connected more than 100 packaging and filling machines to SQL Server and replaced manual production reporting with automated daily reports on overall equipment effectiveness (OEE).
+[Career and selected work](https://teddashh.github.io/experience/?lang=en) · [Website](https://www.ted-h.com/) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [Email](mailto:ted@ted-h.com)
 
-Today I work in cybersecurity across manufacturing sites and build AI software. I design for questions people need to answer for themselves. What did the model provider receive? Which record supports this sentence? Does the configuration a machine reports match the one I assigned?
+## What I learned building systems for factories
 
-[Website](https://www.ted-h.com/) · [Portfolio](https://teddashh.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [Email](mailto:ted@ted-h.com)
+I joined Diamond Wipes International at the IT help desk and went on to become Director of Organizational Development / Information Technology. Two decisions from those years still shape how I design software.
 
-## Featured projects
+**What should the system remember?** I led the technical design when we reimplemented Microsoft Dynamics NAV. Each plant needed its own bills of materials and production routings. Finance needed a continuous record across the changeover. We migrated general ledger entries dating back to 2007.
 
-| Project | What people can do |
-| --- | --- |
-| [Training System](https://teddashh.github.io/cases/Training-System/?lang=en) | Practice a shift handoff, then apply the rule to a new order. Supervisors can check attendance, completion, and scores separately. [Try the case](https://teddashh.github.io/Training-System/demo/?lang=en&course=handover) |
-| [Control AI Chat](https://teddashh.github.io/cases/Control-AI-Chat/?lang=en) | Assign models and budgets by group, check prompts and replies, and review policy decisions alongside costs. |
-| [AI-Sister](https://teddashh.github.io/cases/AI-Sister/?lang=en) | Search local screen text and open the record behind each sentence. With consent, the selected assistant receives matching text and sources. |
-| [Relay Desk](https://teddashh.github.io/cases/helpdesk-system/?lang=en) | Trace a repair conversation back to the laptop in question by linking support tickets to the asset record. |
-| [AI-Intune](https://teddashh.github.io/cases/AI-Intune/?lang=en) | Compare reported settings with assigned versions. Review an independent verification report before expanding a software rollout. |
-| [Freedom Platform](https://teddashh.github.io/cases/freedom-platform/?lang=en) | As a FreeTWAI contributor, I labeled preview features so members can see which agent connections still need authorization. |
+**What should a manager see?** I led the rollout of Domo across six departments. We narrowed more than 500 candidate indicators to fewer than 100. In monthly and quarterly reviews, management could examine downtime and yield alongside on-time delivery and gross margin. On the production floor, our team connected more than 100 packaging and filling machines to SQL Server and automated daily reporting on overall equipment effectiveness.
 
-I also built [Ai-Sister Web](https://ai-sister.com/) for comparing answers and reviews from several models. The AI-Sister desktop project above focuses on finding and citing records from your own computer.
+## Three projects you can inspect
 
-## Experience and research interests
+- **[Control AI Chat](https://teddashh.github.io/cases/Control-AI-Chat/?lang=en)** · What happens to the bill if someone closes the browser halfway through an answer? My TypeScript service checks the prompt and reserves funds before contacting the provider. It records the final charge even if the browser disconnects.
+- **[AI-Intune](https://teddashh.github.io/cases/AI-Intune/?lang=en)** · An installer can finish while a machine still uses the old settings. I built a Go service that compares assigned and reported configurations. For software deployments, a second host independently checks the result before a wider rollout.
+- **[Training System](https://teddashh.github.io/cases/Training-System/?lang=en)** · A work order calls for 120 units. The cart holds 108. [Try the shift handoff](https://teddashh.github.io/Training-System/demo/?lang=en&course=handover), then apply the same rule to a different order. I record SCORM 2004 course completion and exam performance separately.
 
-- **Cybersecurity** · As Assistant Manager, Cybersecurity, I review incidents, identities, application permissions, and endpoint controls across plants. In my software projects, I give operators ways to check permissions, versions, and execution records.
-- **Manufacturing systems** · At Diamond Wipes International, I served as IT Manager and later as Director of Organizational Development / Information Technology. I designed the technical architecture for a Dynamics NAV reimplementation that brought together bills of materials, routings, material requirements planning, and lot traceability across plants. We used wireless barcode scanning to record receipts, picks, and inventory transfers.
-- **Business intelligence** · I led the Domo rollout. My team used SQL and ETL to combine ERP, Salesforce, and internal data in more than 100 dashboards and KPI cards across finance, operations, sales, HR, marketing, and production. Managers could review downtime, yield, on-time delivery, and margin.
-- **Information retrieval and human oversight** · I studied computer science and information engineering at National Central University in Taiwan and earned an M.S. in Computer Information Systems at Florida Institute of Technology. For my capstone, I built a browser toolbar that queried YouTube, ESPN, and Google. I also proposed routing unanswered requests to people. Today I study how readers can trace AI answers back to their sources.
+## Retrieval and human judgment
+
+For my M.S. in Computer Information Systems at Florida Institute of Technology, I built a browser toolbar that searched YouTube, ESPN, and Google. I proposed handing unanswered questions to a person. Today I’m interested in the evidence that person needs. In the [AI-Sister desktop preview](https://teddashh.github.io/cases/AI-Sister/?lang=en), readers can inspect the source behind a sentence. [Ai-Sister Web](https://ai-sister.com/) lets them compare answers and critiques from multiple models.
+
+I also contribute to [FreeTWAI’s Freedom Platform](https://teddashh.github.io/cases/freedom-platform/?lang=en). I review changes and help publish releases. One of my contributions shows members which actions still need authorization when they preview an agent connection.
 
 ## Public projects and collaborations
 
@@ -42,148 +50,148 @@ I also built [Ai-Sister Web](https://ai-sister.com/) for comparing answers and r
 29 projects in four groups. Expand a group to see current scope, status, and source code.
 
 <details>
-<summary><strong>Enterprise systems and cybersecurity</strong> (5)</summary>
+<summary><strong>Manufacturing and IT operations</strong> (5)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Training-System/?lang=en">Training System</a></strong><br><sub>ACTIVE</sub></td>
-    <td>A shift lead finds 108 units on the cart against 120 on the order. This training system lets learners practice the handoff, then tests their judgment on a different order.<br><sub>Python · Django · TypeScript · SCORM 2004 · <a href="https://github.com/teddashh/Training-System">Source ↗</a></sub></td>
+    <td>A shift supervisor needs to know who can apply the procedure on a new order. I designed the system to track attendance, course completion, and exam results separately.<br><sub><a href="https://github.com/teddashh/Training-System">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/helpdesk-system/?lang=en">Relay Desk</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Support staff open a ticket from an assigned laptop, reply to its user, and find that conversation in the asset history. Relay Desk also imports inventory from Snipe-IT.<br><sub>TypeScript · PostgreSQL · Redis · Docker · <a href="https://github.com/teddashh/helpdesk-system">Source ↗</a></sub></td>
+    <td>I linked service tickets to equipment records. Support staff can check who has a laptop, review past repairs, and reply to the current user from one screen.<br><sub><a href="https://github.com/teddashh/helpdesk-system">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-security-scanner/?lang=en">ai-security-scanner</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Reviewers can trace each finding to its source and see which checks finished, failed, or were skipped. The desktop app exports reports in English and Traditional Chinese.<br><sub>Rust · Tauri · React · <a href="https://github.com/TED-H-com/ai-security-scanner">Source ↗</a></sub></td>
+    <td>Which checks actually ran? I combined reports from existing tools and linked each finding to its source so reviewers can see gaps in coverage.<br><sub><a href="https://github.com/TED-H-com/ai-security-scanner">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Freedom-VPN/?lang=en">Freedom VPN</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Organizations running their own NetBird network can manage memberships, devices, and usage across exit nodes. Operators supply the infrastructure.<br><sub>Go · TypeScript · NetBird · <a href="https://github.com/TED-H-com/Freedom-VPN">Source ↗</a></sub></td>
+    <td>NetBird handles connections. I added membership management and usage accounting so administrators can reconcile traffic across devices and network exits.<br><sub><a href="https://github.com/TED-H-com/Freedom-VPN">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/idn-homograph-example/?lang=en">IDN Homograph Demo</a></strong><br><sub>STABLE</sub></td>
-    <td>A bilingual awareness exercise asks readers to compare two similar web addresses, then explains how Unicode characters can make different names look alike.<br><sub>HTML · CSS · JavaScript · <a href="https://github.com/TED-H-com/idn-homograph-example">Source ↗</a></sub></td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/idn-homograph-example/?lang=en">IDN Homograph Demo</a></strong><br><sub>NOTES</sub></td>
+    <td>I designed a bilingual exercise in which staff compare two similar web addresses and identify the character that changes the domain name.<br><sub><a href="https://github.com/TED-H-com/idn-homograph-example">Source ↗</a></sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><strong>AI governance and model evaluation</strong> (9)</summary>
+<summary><strong>AI applications</strong> (9)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Control-AI-Chat/?lang=en">Control AI Chat</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Administrators assign models by group and set spending limits. The chat service checks prompts and replies against policy and records decisions for auditors.<br><sub>TypeScript · Hono · React · SQLite · Docker · <a href="https://github.com/TED-H-com/Control-AI-Chat">Source ↗</a></sub></td>
+    <td>I designed a self-hosted AI chat service with group permissions and spending limits. Each request leaves a record of the policy checks and actual cost.<br><sub><a href="https://github.com/TED-H-com/Control-AI-Chat">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Sister/?lang=en">AI-Sister</a></strong><br><sub>EARLY STAGE</sub></td>
-    <td>Find an earlier screen by searching text recognized on your computer. In this alpha, a selected AI tool can receive matching text with your permission and cite the source.<br><sub>Tauri 2 · Rust · SQLite · Local OCR · <a href="https://github.com/TED-H-com/AI-Sister">Source ↗</a></sub></td>
+    <td>When a desktop assistant cites a past decision, how can you check it? I designed a local search that links each cited sentence back to the corresponding screen record.<br><sub><a href="https://github.com/TED-H-com/AI-Sister">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat-desktop/?lang=en">Multi-AI Chat Desktop</a></strong><br><sub>STABLE</sub></td>
-    <td>Assign four AI services to draft and review an answer. Desktop snapshots and replay let you inspect the exchanges that led to the final draft.<br><sub>Tauri 2 · React · TypeScript · Rust · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop">Source ↗</a></sub></td>
+    <td>An objection can disappear from a final draft. I added snapshots and replay so reviewers can follow how the AI services challenged and revised each answer.<br><sub><a href="https://github.com/TED-H-com/multi-ai-chat-desktop">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat/?lang=en">Multi-AI Chat</a></strong><br><sub>ACTIVE</sub></td>
-    <td>A Chrome side panel coordinates four signed-in AI tabs. It saves progress so a browser extension restart can resume the discussion.<br><sub>Chrome MV3 · React · TypeScript · <a href="https://github.com/TED-H-com/multi-ai-chat">Source ↗</a></sub></td>
+    <td>My Chrome extension coordinates several AI conversations in one side panel. It saves progress between turns so a background restart need not interrupt a review.<br><sub><a href="https://github.com/TED-H-com/multi-ai-chat">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-terminal/?lang=en">Multi-AI Terminal</a></strong><br><sub>PAUSED</sub></td>
-    <td>A local coding workspace assigns tasks in stages. The report distinguishes generated code, review decisions, and work that passed verification.<br><sub>TypeScript · React · Node.js · Tauri 2 · <a href="https://github.com/TED-H-com/multi-ai-terminal">Source ↗</a></sub></td>
+    <td>I separated code generation, review, and verification in a local workspace. A reviewer can inspect the patch and test record behind each decision.<br><sub><a href="https://github.com/TED-H-com/multi-ai-terminal">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-brainstorming/?lang=en">AI Brainstorming</a></strong><br><sub>PAUSED</sub></td>
-    <td>Submit an idea for 5, 12, or 16 rounds of review. A saved link lets you return to the discussion and download the transcript as Markdown.<br><sub>Hono · React · SQLite · OpenRouter · <a href="https://github.com/TED-H-com/ai-brainstorming">Source ↗</a></sub></td>
+    <td>Authors can leave a proposal with a panel of AI models and return to a written critique. I designed the session records so the discussion remains available for review.<br><sub><a href="https://github.com/TED-H-com/ai-brainstorming">Source ↗</a></sub></td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/claude-idea-review-skill/?lang=en">Claude Idea Review Skill</a></strong><br><sub>STABLE</sub></td>
-    <td>Claude examines an idea from four perspectives and saves a printable report with a recommendation and a stopping condition.<br><sub>Claude Code skill · Python · <a href="https://github.com/TED-H-com/claude-idea-review-skill">Source ↗</a></sub></td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/claude-idea-review-skill/?lang=en">Claude Idea Review Skill</a></strong><br><sub>UTILITY</sub></td>
+    <td>I wrote a Claude Code skill that reviews a proposal from four perspectives. Its report states what to test next and when to stop investing in the idea.<br><sub><a href="https://github.com/TED-H-com/claude-idea-review-skill">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/metamuse-cli/?lang=en">MetaMuse CLI</a></strong><br><sub>EARLY STAGE</sub></td>
-    <td>Search imported comments and transcripts locally, then save a draft with citations that lead back to the original passages.<br><sub>Python · CLI · MCP · SQLite · <a href="https://github.com/TED-H-com/metamuse-cli">Source ↗</a></sub></td>
+    <td>An editor checking a quote needs the surrounding conversation. I linked drafts to imported comments and transcripts in a searchable local archive.<br><sub><a href="https://github.com/TED-H-com/metamuse-cli">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Web_Comfyui/?lang=en">Web ComfyUI</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Organize characters, media, and generation jobs in one web console. The public demo shows the controls. Generating media requires a separate ComfyUI installation.<br><sub>Python · ComfyUI · JavaScript · <a href="https://github.com/TED-H-com/Web_Comfyui">Source ↗</a></sub></td>
+    <td>Before submitting a job, creators can see which models and processing steps it needs. I brought those requirements, media, and job history into one ComfyUI console.<br><sub><a href="https://github.com/TED-H-com/Web_Comfyui">Source ↗</a></sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><strong>AI agents and automation</strong> (9)</summary>
+<summary><strong>Agent operations</strong> (9)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Intune/?lang=en">AI-Intune</a></strong><br><sub>ACTIVE</sub></td>
-    <td>A separate verifier checks whether a deployment reached the intended state. Operators can compare that verdict with the installation log on Linux, macOS, and Windows.<br><sub>Go · Linux · macOS · Windows · <a href="https://github.com/TED-H-com/AI-Intune">Source ↗</a></sub></td>
+    <td>I designed a management service for computers running AI coding agents. It compares assigned settings with device reports and calls for a separate check before a wider rollout.<br><sub><a href="https://github.com/TED-H-com/AI-Intune">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-agent-connector/?lang=en">Better Agent Dashboard</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Project teams can open the original issue, discuss a proposed change, and inspect delivery records from the same web or desktop workspace.<br><sub>Python · Web · Tauri · MCP · <a href="https://github.com/TED-H-com/bat-agent-connector">Source ↗</a></sub></td>
+    <td>A project lead can trace a proposed change from discussion to approval and delivery. I connected those records in a shared dashboard for Better Agent Terminal.<br><sub><a href="https://github.com/TED-H-com/bat-agent-connector">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/agentic-smart-home/?lang=en">Agentic Smart Home</a></strong><br><sub>ACTIVE</sub></td>
-    <td>The local Home Assistant integration lists discovered devices and asks an administrator to review them before adding them through supported setup flows.<br><sub>Python · Home Assistant OS · <a href="https://github.com/TED-H-com/agentic-smart-home">Source ↗</a></sub></td>
+    <td>I developed a local Home Assistant integration that lists newly discovered devices and leaves the decision to add them with the administrator.<br><sub><a href="https://github.com/TED-H-com/agentic-smart-home">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/TokenMonster/?lang=en">TokenMonster</a></strong><br><sub>PAUSED</sub></td>
-    <td>A local dashboard compares token usage across four coding tools. Eleven companion characters unlock as the usage records reach milestones.<br><sub>TypeScript · Electron · Node.js · SQLite · <a href="https://github.com/TED-H-com/TokenMonster">Source ↗</a></sub></td>
+    <td>Four coding tools store usage in different formats. I normalized their local records so users can compare token consumption by date, provider, and model.<br><sub><a href="https://github.com/TED-H-com/TokenMonster">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/mcp-memory-server/?lang=en">MCP Memory Server</a></strong><br><sub>PAUSED</sub></td>
-    <td>Keep decisions, resolved issues, and open questions in separate SQLite databases for each workspace. Agents retrieve relevant records through MCP.<br><sub>Python · FastMCP · SQLite · <a href="https://github.com/TED-H-com/mcp-memory-server">Source ↗</a></sub></td>
+    <td>A project decision carries different weight from an open question. I designed a workspace database that keeps them distinct when an AI assistant retrieves earlier records.<br><sub><a href="https://github.com/TED-H-com/mcp-memory-server">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/openclaw-hermes-watcher/?lang=en">openclaw-hermes-watcher</a></strong><br><sub>STABLE</sub></td>
-    <td>Hermes proposes changes to an OpenClaw installation. A script monitors the configuration, and high-risk changes require the operator’s approval.<br><sub>Bash · systemd · YAML · <a href="https://github.com/TED-H-com/openclaw-hermes-watcher">Source ↗</a></sub></td>
+    <td>I added monitoring and approval rules to an existing OpenClaw installation. Hermes proposes updates, and the operator reviews high-risk changes.<br><sub><a href="https://github.com/TED-H-com/openclaw-hermes-watcher">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-cowork/?lang=en">bat-cowork</a></strong><br><sub>EARLY STAGE</sub></td>
-    <td>This prototype assigns one person to direct a shared task. A browser interface can read the local service. The desktop client remains unfinished.<br><sub>TypeScript · Node.js · Tauri · <a href="https://github.com/TED-H-com/bat-cowork">Source ↗</a></sub></td>
+    <td>I prototyped a collaboration model where one person directs a coding agent while others comment or propose changes. The desktop client is still in development.<br><sub><a href="https://github.com/TED-H-com/bat-cowork">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/clawd-lobster/?lang=en">Clawd-Lobster</a></strong><br><sub>PAUSED</sub></td>
-    <td>An experimental Claude Code toolkit combines four review roles, memory for each workspace, and scheduled Git synchronization between computers.<br><sub>Python · MCP · SQLite · Claude Code · <a href="https://github.com/TED-H-com/clawd-lobster">Source ↗</a></sub></td>
+    <td>I tested how a team could keep design reviews, project memory, and code in sync when switching computers. The experiment used Claude Code and Git.<br><sub><a href="https://github.com/TED-H-com/clawd-lobster">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/agy-openai-shim/?lang=en">agy-openai-shim</a></strong><br><sub>EARLY STAGE</sub></td>
-    <td>A local adapter lets software that uses the OpenAI chat format send a request to the Antigravity command line.<br><sub>Python · Antigravity CLI · systemd · <a href="https://github.com/TED-H-com/agy-openai-shim">Source ↗</a></sub></td>
+    <td>This local adapter translates chat requests for the Antigravity command line. I added a Python interface to an existing open-source client.<br><sub><a href="https://github.com/TED-H-com/agy-openai-shim">Source ↗</a></sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><strong>Community software, documents, and learning</strong> (6)</summary>
+<summary><strong>Community and experiments</strong> (6)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/freedom-platform/?lang=en">Freedom Platform · FreeTWAI</a></strong><br><sub>ACTIVE</sub></td>
-    <td>I contribute to FreeTWAI’s shared platform. I labeled preview features for agent permissions and helped publish version 0.14.1.<br><sub>TypeScript · PostgreSQL · <a href="https://github.com/FreeTWAI/freedom-platform">Source ↗</a></sub></td>
+    <td>I help maintain FreeTWAI’s community platform. I clarified which agent permissions were still in preview, fixed links to unlisted guilds, and helped publish a release.<br><sub><a href="https://github.com/FreeTWAI/freedom-platform">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/pdf-helper/?lang=en">PDF Helper</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Reorder pages and prepare booklets in the browser. A local installation adds 40 document tools, including text recognition and Office conversion.<br><sub>JavaScript · Python · Tesseract · <a href="https://github.com/teddashh/pdf-helper">Source ↗</a></sub></td>
+    <td>Staff can compare a PDF page before and after each processing step. I designed batch recovery to retry unfinished files while preserving completed work.<br><sub><a href="https://github.com/teddashh/pdf-helper">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/slides-helper/?lang=en">Slides Helper</a></strong><br><sub>ACTIVE</sub></td>
-    <td>Prepare an outline from source files, review each slide for missing material and layout problems, then rehearse with the same deck.<br><sub>Node.js · JavaScript · SQLite · <a href="https://github.com/teddashh/slides-helper">Source ↗</a></sub></td>
+    <td>My presentation editor shows the original slide alongside an AI revision. Authors decide which changes to accept and can restore an earlier version.<br><sub><a href="https://github.com/teddashh/slides-helper">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/freeworkshop-issue-assets/?lang=en">freeworkshop-issue-assets</a></strong><br><sub>UTILITY</sub></td>
-    <td>The FreeTWAI Discord bot stores screenshots for confirmed GitHub issues here so readers can still see them after attachment links expire.<br><sub>GitHub · Discord bot · <a href="https://github.com/teddashh/freeworkshop-issue-assets">Source ↗</a></sub></td>
+    <td>Discord attachment links can expire while a report is still open. I maintain a public archive for screenshots attached to FreeTWAI issues on GitHub.<br><sub><a href="https://github.com/teddashh/freeworkshop-issue-assets">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/zhan-dou-tuo-luo/?lang=en">AI Beyblade X Notes</a></strong><br><sub>NOTES</sub></td>
-    <td>Traditional Chinese notes use the scoring rules of Beyblade X to explain how to assign three different roles in a match.<br><sub>Markdown · 繁體中文 · <a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">Source ↗</a></sub></td>
+    <td>I edited AI-Sister discussions into Traditional Chinese practice notes on choosing a three-top lineup under the Beyblade X scoring rules.<br><sub><a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">Source ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/reset-therapy/?lang=en">Reset Therapy</a></strong><br><sub>TOY</sub></td>
-    <td>A browser parody simulates four AI usage counters. Resetting them releases a golden dragon and leaves real account quotas untouched.<br><sub>HTML · JavaScript · <a href="https://github.com/TED-H-com/reset-therapy">Source ↗</a></sub></td>
+    <td>I made a browser game that parodies AI usage limits. Players reset imaginary counters to release a golden dragon.<br><sub><a href="https://github.com/TED-H-com/reset-therapy">Source ↗</a></sub></td>
   </tr>
 </table>
 
@@ -204,4 +212,4 @@ I also built [Ai-Sister Web](https://ai-sister.com/) for comparing answers and r
   </picture>
 </p>
 
-<p align="center"><sub>Public data only, updated daily by <a href="https://github.com/TED-H-com/github-profile-summary-cards">my fork of github-profile-summary-cards</a>.</sub></p>
+<p align="center"><sub>Public activity compiled with <a href="https://github.com/TED-H-com/github-profile-summary-cards">my fork of github-profile-summary-cards</a>.</sub></p>

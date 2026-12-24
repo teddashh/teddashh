@@ -1,40 +1,48 @@
-[English](./README.md) · **繁體中文**
+<a id="traditional-chinese"></a>
 
-<img src="./assets/profile-cover.svg" width="100%" alt="">
+<p align="right">
+  <a href="./README.md">English</a> · <strong>繁體中文</strong>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-dark.svg">
+    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg">
+    <img src="./assets/profile-hero-light.svg" width="100%" alt="Ted Huang · 企業系統與 AI 應用">
+  </picture>
+</p>
 
 # Ted Huang
 
-**企業資訊、製造系統、資安治理與 AI 應用**
+我現任製造業資安副理，負責跨廠資安事件研判，也審查 Microsoft Entra ID 的應用程式權限。工作之餘，我自己開發軟體，常會問自己，**要讓 AI 代理程式繼續執行下一步，負責放行的人得先看到什麼證據？**
 
-在工廠，生產主管每天都要知道哪一台機器停了、停了多久、產量受了多少影響。我和團隊把 100 多台包裝機與充填機的生產資料接進 SQL Server，每天自動產出設備綜合效率（OEE）報表，取代人工報工。
+[職涯與代表案例](https://teddashh.github.io/experience/?lang=zh-TW) · [個人網站](https://www.ted-h.com/zh_TW) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [聯絡我](mailto:ted@ted-h.com)
 
-現在我負責跨廠資安，也開發 AI 軟體。我在意的是使用者能不能自己核對結果。服務商收到了哪些文字？一段回答引用了哪份紀錄？一台電腦回報的設定和管理員指派的版本是否一致？
+## 在工廠做資訊系統，我學會了兩件事
 
-[個人網站](https://www.ted-h.com/zh_TW) · [專案作品集](https://teddashh.github.io/?lang=zh-TW) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [聯絡我](mailto:ted@ted-h.com)
+在 Diamond Wipes International，我從資訊服務台做起，接手系統管理、帶領團隊，後來擔任資訊經理，再升任組織發展與資訊技術總監。那幾年做過的兩個決定，至今仍影響我設計軟體的方式。
 
-## 代表作品
+**哪些資料一定要留下來？** 重新導入 Microsoft Dynamics NAV 時，我負責技術架構。各廠的用料和加工順序不同，我和專案經理、工業工程師一起設計各廠的物料清單與製程路線。對財務同仁來說，換系統後還要能查舊帳。團隊把 2007 年以來的總帳明細一併移轉到新系統。
 
-| 專案 | 實際用途 |
-| --- | --- |
-| [Training System](https://teddashh.github.io/cases/Training-System/?lang=zh-TW) | 學員先練習交班，再換一張工單應試。主管可分別查看出席、完課與成績。[試做交班案例](https://teddashh.github.io/Training-System/demo/?lang=zh&course=handover) |
-| [Control AI Chat](https://teddashh.github.io/cases/Control-AI-Chat/?lang=zh-TW) | 依群組分配可用模型與預算，檢查提問和回覆，留下政策與費用紀錄。 |
-| [AI-Sister](https://teddashh.github.io/cases/AI-Sister/?lang=zh-TW) | 在本機搜尋畫面文字，從回答逐句回查出處。獲得同意後，指定的助理可接收符合的文字與來源。 |
-| [Relay Desk](https://teddashh.github.io/cases/helpdesk-system/?lang=zh-TW) | 把工單和設備連在一起。服務台人員能從一台筆電的履歷找到過去的報修對話。 |
-| [AI-Intune](https://teddashh.github.io/cases/AI-Intune/?lang=zh-TW) | 比對設定版本，並由另一台主機驗證部署結果，供管理員決定是否擴大部署。 |
-| [自由工坊](https://teddashh.github.io/cases/freedom-platform/?lang=zh-TW) | 我參與 FreeTWAI 社群平臺開發，標示代理連線的預覽範圍，讓會員看得出哪些操作仍需授權。 |
+**主管開會時，哪些數字值得看？** 我主導六個部門導入 Domo，和團隊從 500 多項候選指標中篩選出不到 100 項。到了月會和季會，主管能把停機時間、良率、準時交貨率和毛利率放在一起檢視。生產端另有一套系統，團隊把 100 多台包裝機與充填機的資料寫入 SQL Server，每天自動產出設備綜合效率（OEE）報表。
 
-我也開發了 [Ai-Sister Web](https://ai-sister.com/)，讓多個模型針對同一個問題各自作答、相互審查。上表的 AI-Sister 是另一個專案，專門協助使用者找回桌面上的紀錄。
+## 三件獨立開發的作品
 
-## 工作經歷與研究方向
+- **[Control AI Chat](https://teddashh.github.io/cases/Control-AI-Chat/?lang=zh-TW)** · 模型才回答一半，使用者就關掉瀏覽器，這筆費用怎麼算？我用 TypeScript 開發的服務會先檢查提問、預留費用，再把通過檢查的文字送給模型供應商。即使瀏覽器斷線，系統仍會記錄最後的費用。
+- **[AI-Intune](https://teddashh.github.io/cases/AI-Intune/?lang=zh-TW)** · 安裝程式跑完了，電腦卻可能還在用舊設定。我用 Go 開發管理服務，逐台比對指派與回報的設定。部署軟體時，另由一台主機獨立驗證，讓管理員據此決定是否擴大部署。
+- **[Training System](https://teddashh.github.io/cases/Training-System/?lang=zh-TW)** · 工單寫著 120 件，推車上只有 108 件。[試著接手這一班](https://teddashh.github.io/Training-System/demo/?lang=zh-TW&course=handover)，再換一張工單考考自己。我把 SCORM 2004 完課紀錄與考試成績分開，讓講師看得出學員能否把規則用在新情境裡。
 
-- **企業資安**　擔任資安副理，負責跨廠事件研判、身分與應用程式權限審查、端點管理。把審查時需要回答的問題寫進軟體，讓操作人員可以核對權限、版本和執行紀錄。
-- **製造系統**　在 Diamond Wipes International 歷任資訊經理及組織發展與資訊技術總監。我負責 Dynamics NAV 重新導入的技術架構，整合跨廠物料清單、製程路線、物料需求規劃與批號追溯，並用無線條碼記錄收貨、揀料與移倉。
-- **商業智慧**　主導 Domo 導入，團隊以 SQL 和 ETL 串接 ERP、Salesforce 與內部資料庫，為財務、營運、業務、人資、行銷和生產六個部門建置合計 100 多份儀表板與指標卡，供主管檢視停機、良率、準時交貨與毛利。
-- **資訊檢索與人機協作**　就讀國立中央大學資訊工程學系，後於佛羅里達理工學院取得電腦資訊系統碩士學位。我的畢業專題實作了可查詢 YouTube、ESPN 與 Google 的瀏覽器工具列，也提出讓人員接手未解問題的設計。現在我研究如何讓讀者沿著 AI 的引用回查原始資料。
+## 資訊檢索與人的判斷
+
+在佛羅里達理工學院攻讀電腦資訊系統碩士時，我做了一個能查詢 YouTube、ESPN 和 Google 的瀏覽器工具列，也提出把程式答不出來的問題轉交給人的構想。現在我更關心人接手以後，能憑什麼判斷答案是否可靠。在 [AI-Sister 桌面預覽版](https://teddashh.github.io/cases/AI-Sister/?lang=zh-TW)，讀者可以逐句回查原始紀錄。在 [Ai-Sister Web](https://ai-sister.com/)，則可以比較不同模型的回答與相互評論。
+
+我也參與 [FreeTWAI 自由工坊](https://teddashh.github.io/cases/freedom-platform/?lang=zh-TW) 的開發、程式碼審查與版本發布。其中一項修改，讓會員在預覽代理程式連線時，就能看出哪些操作還需要授權。
 
 ## 公開專案與協作
 
-[專案清單](./projects/README.md) · [如何閱讀案例與圖解](https://github.com/TED-H-com/teddashh/blob/main/docs/portfolio.md)
+[專案索引](./projects/README.md) · [作品集閱讀說明](https://github.com/TED-H-com/teddashh/blob/main/docs/portfolio.md)
 
 <!-- projects:start -->
 <!-- Generated from hub.json in TED-H-com/ted-h-com.github.io by kit/render_profile.py. -->
@@ -42,148 +50,148 @@
 這裡收錄 29 個專案。展開下方四個分類，可查看專案用途、進度與原始碼。
 
 <details>
-<summary><strong>企業系統與資訊安全</strong> (5)</summary>
+<summary><strong>製造與企業資訊</strong> (5)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Training-System/?lang=zh-TW">Training System</a></strong><br><sub>持續開發</sub></td>
-    <td>工單寫了 120 件，推車上只有 108 件。學員先練習怎麼交班，再用另一張工單測驗，判斷哪些貨可以放行。<br><sub>Python · Django · TypeScript · SCORM 2004 · <a href="https://github.com/teddashh/Training-System">原始碼 ↗</a></sub></td>
+    <td>交班主管需要知道員工遇到新工單時，能否正確判斷哪些貨可以放行。我在訓練系統中把出席、完課與考試結果分開記錄。<br><sub><a href="https://github.com/teddashh/Training-System">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/helpdesk-system/?lang=zh-TW">Relay Desk</a></strong><br><sub>持續開發</sub></td>
-    <td>服務台人員可以從已配發的筆電建立工單、回覆使用者，日後再從設備履歷查到對話。也可匯入 Snipe-IT 的資產資料。<br><sub>TypeScript · PostgreSQL · Redis · Docker · <a href="https://github.com/teddashh/helpdesk-system">原始碼 ↗</a></sub></td>
+    <td>我把報修工單與資產履歷串在一起。服務台人員在同一畫面就能確認筆電由誰保管、查閱歷次報修紀錄並回覆使用者。<br><sub><a href="https://github.com/teddashh/helpdesk-system">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-security-scanner/?lang=zh-TW">ai-security-scanner</a></strong><br><sub>持續開發</sub></td>
-    <td>審查人員可以追溯每項發現的來源，並分辨哪些檢查已完成、失敗或略過。桌面程式可匯出英文與繁體中文報告。<br><sub>Rust · Tauri · React · <a href="https://github.com/TED-H-com/ai-security-scanner">原始碼 ↗</a></sub></td>
+    <td>這次到底查了哪些項目？我整合多套資安工具的報告，讓審查人員能追溯每項發現的出處，也看得出哪些檢查還沒完成。<br><sub><a href="https://github.com/TED-H-com/ai-security-scanner">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Freedom-VPN/?lang=zh-TW">Freedom VPN</a></strong><br><sub>持續開發</sub></td>
-    <td>自架 NetBird 網路的組織可以管理會員與裝置，並彙整不同出口節點的用量。主機和網路環境由營運者提供。<br><sub>Go · TypeScript · NetBird · <a href="https://github.com/TED-H-com/Freedom-VPN">原始碼 ↗</a></sub></td>
+    <td>連線由 NetBird 負責。我另外開發會員與用量管理服務，讓管理員能核對同一會員經不同裝置和出口節點產生的流量。<br><sub><a href="https://github.com/TED-H-com/Freedom-VPN">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/idn-homograph-example/?lang=zh-TW">IDN Homograph Demo</a></strong><br><sub>穩定</sub></td>
-    <td>中英雙語資安教材。讀者先比較兩個外觀近似的網址，再了解不同的 Unicode 字元為什麼看起來一樣。<br><sub>HTML · CSS · JavaScript · <a href="https://github.com/TED-H-com/idn-homograph-example">原始碼 ↗</a></sub></td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/idn-homograph-example/?lang=zh-TW">IDN Homograph Demo</a></strong><br><sub>筆記</sub></td>
+    <td>我設計了一份雙語資安練習，讓同仁比較兩個相似的網址，找出哪一個字元讓它們指向不同網域。<br><sub><a href="https://github.com/TED-H-com/idn-homograph-example">原始碼 ↗</a></sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><strong>AI 治理與模型評估</strong> (9)</summary>
+<summary><strong>AI 應用</strong> (9)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Control-AI-Chat/?lang=zh-TW">Control AI Chat</a></strong><br><sub>持續開發</sub></td>
-    <td>管理員依群組開放模型並設定預算。系統按政策檢查提問與回答，記錄每次處理結果，供稽核人員查閱。<br><sub>TypeScript · Hono · React · SQLite · Docker · <a href="https://github.com/TED-H-com/Control-AI-Chat">原始碼 ↗</a></sub></td>
+    <td>我設計的自架 AI 對話系統讓管理員依群組開放模型、設定預算。稽核人員可以核對每次請求的政策檢查結果與實際費用。<br><sub><a href="https://github.com/TED-H-com/Control-AI-Chat">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Sister/?lang=zh-TW">AI-Sister</a></strong><br><sub>早期階段</sub></td>
-    <td>用本機辨識的文字找回先前的畫面。這個測試版在取得同意後，才會把相關文字交給你選的 AI 工具，讓回答附上出處。<br><sub>Tauri 2 · Rust · SQLite · Local OCR · <a href="https://github.com/TED-H-com/AI-Sister">原始碼 ↗</a></sub></td>
+    <td>桌面助理提到一項過去的決定，該怎麼查證？我把本機檢索和畫面紀錄連在一起，讓使用者能逐句點開出處。<br><sub><a href="https://github.com/TED-H-com/AI-Sister">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat-desktop/?lang=zh-TW">Multi-AI Chat Desktop</a></strong><br><sub>穩定</sub></td>
-    <td>讓四個 AI 服務分工起草、互評，再從桌面版儲存的快照與重播紀錄，查看定稿前每一輪討論。<br><sub>Tauri 2 · React · TypeScript · Rust · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop">原始碼 ↗</a></sub></td>
+    <td>定稿時，早先的反對意見可能已經不見了。我設計了快照與重播功能，讓審查者能回看各個 AI 服務如何質疑和修改答案。<br><sub><a href="https://github.com/TED-H-com/multi-ai-chat-desktop">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat/?lang=zh-TW">Multi-AI Chat</a></strong><br><sub>持續開發</sub></td>
-    <td>透過 Chrome 側邊面板協調四個已登入的 AI 分頁。擴充功能會儲存進度，重新啟動後可以接續討論。<br><sub>Chrome MV3 · React · TypeScript · <a href="https://github.com/TED-H-com/multi-ai-chat">原始碼 ↗</a></sub></td>
+    <td>我開發的 Chrome 擴充功能透過同一個側邊面板協調多個 AI 對話，逐輪保存進度，讓背景服務重新啟動後仍可接續審查。<br><sub><a href="https://github.com/TED-H-com/multi-ai-chat">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-terminal/?lang=zh-TW">Multi-AI Terminal</a></strong><br><sub>暫停開發</sub></td>
-    <td>在本機分階段指派程式開發工作。報告分開標示模型產出的程式、審查決定與已通過驗證的工作。<br><sub>TypeScript · React · Node.js · Tauri 2 · <a href="https://github.com/TED-H-com/multi-ai-terminal">原始碼 ↗</a></sub></td>
+    <td>我把程式產生、審查和驗證分成三個階段。審查人員可以在本機查閱每次決定所依據的修改內容與測試紀錄。<br><sub><a href="https://github.com/TED-H-com/multi-ai-terminal">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-brainstorming/?lang=zh-TW">AI Brainstorming</a></strong><br><sub>暫停開發</sub></td>
-    <td>提交構想後，可選擇 5、12 或 16 輪審查。保留連結就能回來查看討論，並下載 Markdown 紀錄。<br><sub>Hono · React · SQLite · OpenRouter · <a href="https://github.com/TED-H-com/ai-brainstorming">原始碼 ↗</a></sub></td>
+    <td>提案人可以先離開，等模型討論完再回來看書面意見。我把各輪發言保存下來，讓提案人能追查結論怎麼形成。<br><sub><a href="https://github.com/TED-H-com/ai-brainstorming">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/claude-idea-review-skill/?lang=zh-TW">Claude Idea Review Skill</a></strong><br><sub>穩定</sub></td>
-    <td>Claude 從四個角度檢視構想，再把建議與停止條件整理成可列印的報告。<br><sub>Claude Code skill · Python · <a href="https://github.com/TED-H-com/claude-idea-review-skill">原始碼 ↗</a></sub></td>
+    <td valign="top"><strong><a href="https://teddashh.github.io/cases/claude-idea-review-skill/?lang=zh-TW">Claude Idea Review Skill</a></strong><br><sub>工具倉庫</sub></td>
+    <td>我撰寫的 Claude Code 技能從四個角度審查提案，列出下一步要驗證的假設，以及應該停止投入的條件。<br><sub><a href="https://github.com/TED-H-com/claude-idea-review-skill">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/metamuse-cli/?lang=zh-TW">MetaMuse CLI</a></strong><br><sub>早期階段</sub></td>
-    <td>在本機搜尋匯入的留言與逐字稿，把草稿和引用來源一起保存，方便逐段查證。<br><sub>Python · CLI · MCP · SQLite · <a href="https://github.com/TED-H-com/metamuse-cli">原始碼 ↗</a></sub></td>
+    <td>編輯核對引文時，需要前後文。我把草稿連回匯入的留言與逐字稿，讓編輯能在本機搜尋並核對原文。<br><sub><a href="https://github.com/TED-H-com/metamuse-cli">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/Web_Comfyui/?lang=zh-TW">Web ComfyUI</a></strong><br><sub>持續開發</sub></td>
-    <td>從同一個網頁管理角色、素材與生成工作。公開示範可試用操作介面，實際生成需要另外安裝 ComfyUI。<br><sub>Python · ComfyUI · JavaScript · <a href="https://github.com/TED-H-com/Web_Comfyui">原始碼 ↗</a></sub></td>
+    <td>創作者送出影音生成工作前，可以先確認需要哪些模型和處理步驟。我把這些條件、素材與歷次工作紀錄放進同一個 ComfyUI 介面。<br><sub><a href="https://github.com/TED-H-com/Web_Comfyui">原始碼 ↗</a></sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><strong>AI 代理與自動化</strong> (9)</summary>
+<summary><strong>代理程式維運</strong> (9)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Intune/?lang=zh-TW">AI-Intune</a></strong><br><sub>持續開發</sub></td>
-    <td>由另一台主機驗證部署是否符合指定狀態。管理員可比對驗證結果與 Linux、macOS、Windows 電腦的安裝紀錄。<br><sub>Go · Linux · macOS · Windows · <a href="https://github.com/TED-H-com/AI-Intune">原始碼 ↗</a></sub></td>
+    <td>我為執行 AI 程式開發工具的電腦設計管理系統，逐台核對指定設定與實際回報。擴大部署之前，再由另一台主機驗證結果。<br><sub><a href="https://github.com/TED-H-com/AI-Intune">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-agent-connector/?lang=zh-TW">Better Agent Dashboard</a></strong><br><sub>持續開發</sub></td>
-    <td>團隊能從網頁或桌面版查閱原始問題、討論修改建議，並核對交付紀錄。<br><sub>Python · Web · Tauri · MCP · <a href="https://github.com/TED-H-com/bat-agent-connector">原始碼 ↗</a></sub></td>
+    <td>專案負責人可以從原始討論追溯到變更核准與交付紀錄。我為使用 Better Agent Terminal 的團隊開發儀表板，把這些紀錄串起來。<br><sub><a href="https://github.com/TED-H-com/bat-agent-connector">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/agentic-smart-home/?lang=zh-TW">Agentic Smart Home</a></strong><br><sub>持續開發</sub></td>
-    <td>本機整合會列出 Home Assistant 探索到的裝置。管理員確認後，才透過支援的原生設定流程加入裝置。<br><sub>Python · Home Assistant OS · <a href="https://github.com/TED-H-com/agentic-smart-home">原始碼 ↗</a></sub></td>
+    <td>我開發的 Home Assistant 本機整合會列出新發現的裝置，由管理員逐項核對，再決定是否加入。<br><sub><a href="https://github.com/TED-H-com/agentic-smart-home">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/TokenMonster/?lang=zh-TW">TokenMonster</a></strong><br><sub>暫停開發</sub></td>
-    <td>在本機儀表板比較四種程式開發工具的 token 用量。使用紀錄達到里程碑時，可逐步解鎖 11 個陪伴角色。<br><sub>TypeScript · Electron · Node.js · SQLite · <a href="https://github.com/TED-H-com/TokenMonster">原始碼 ↗</a></sub></td>
+    <td>四種 AI 開發工具各自記錄用量。我把本機紀錄整理成一致的格式，方便使用者按日期、服務商與模型比較 token 消耗量。<br><sub><a href="https://github.com/TED-H-com/TokenMonster">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/mcp-memory-server/?lang=zh-TW">MCP Memory Server</a></strong><br><sub>暫停開發</sub></td>
-    <td>每個工作區使用獨立的 SQLite 資料庫，保存決策、已解決的問題與待辦議題。AI 代理透過 MCP 查詢相關紀錄。<br><sub>Python · FastMCP · SQLite · <a href="https://github.com/TED-H-com/mcp-memory-server">原始碼 ↗</a></sub></td>
+    <td>專案做過哪些決定，還有哪些問題沒解決？我在每個工作區分開保存這兩種紀錄，讓 AI 助理能透過 MCP 查詢。<br><sub><a href="https://github.com/TED-H-com/mcp-memory-server">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/openclaw-hermes-watcher/?lang=zh-TW">openclaw-hermes-watcher</a></strong><br><sub>穩定</sub></td>
-    <td>Hermes 提出 OpenClaw 調整建議，監控程式定期核對設定。高風險變更須經管理員核准。<br><sub>Bash · systemd · YAML · <a href="https://github.com/TED-H-com/openclaw-hermes-watcher">原始碼 ↗</a></sub></td>
+    <td>我在既有的 OpenClaw 環境加入監控與核准規則。Hermes 提出更新建議，高風險變更交由管理員審核。<br><sub><a href="https://github.com/TED-H-com/openclaw-hermes-watcher">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-cowork/?lang=zh-TW">bat-cowork</a></strong><br><sub>早期階段</sub></td>
-    <td>這個原型讓一人主導一項協作任務。瀏覽器可以讀取本機服務，桌面版仍在開發中。<br><sub>TypeScript · Node.js · Tauri · <a href="https://github.com/TED-H-com/bat-cowork">原始碼 ↗</a></sub></td>
+    <td>我以原型測試多人協作方式，由一人指揮開發代理，其他人留言或提出修改建議。桌面版仍在開發中。<br><sub><a href="https://github.com/TED-H-com/bat-cowork">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/clawd-lobster/?lang=zh-TW">Clawd-Lobster</a></strong><br><sub>暫停開發</sub></td>
-    <td>實驗性的 Claude Code 工具組，整合四種審查角色、各工作區的記憶，以及電腦之間的 Git 定時同步。<br><sub>Python · MCP · SQLite · Claude Code · <a href="https://github.com/TED-H-com/clawd-lobster">原始碼 ↗</a></sub></td>
+    <td>我用 Claude Code 和 Git 測試跨電腦協作，讓團隊換機時能一併取得設計審查紀錄、專案背景與程式碼。<br><sub><a href="https://github.com/TED-H-com/clawd-lobster">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/agy-openai-shim/?lang=zh-TW">agy-openai-shim</a></strong><br><sub>早期階段</sub></td>
-    <td>本機轉接程式讓採用 OpenAI 聊天格式的工具，透過 Antigravity 命令列送出請求。<br><sub>Python · Antigravity CLI · systemd · <a href="https://github.com/TED-H-com/agy-openai-shim">原始碼 ↗</a></sub></td>
+    <td>這個本機轉接工具能把 OpenAI 格式的對話請求交給 Antigravity 命令列處理。我在既有開源用戶端上加了一層 Python 介面。<br><sub><a href="https://github.com/TED-H-com/agy-openai-shim">原始碼 ↗</a></sub></td>
   </tr>
 </table>
 
 </details>
 
 <details>
-<summary><strong>社群軟體、文件工具與學習筆記</strong> (6)</summary>
+<summary><strong>社群與實驗</strong> (6)</summary>
 
 <table width="100%">
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/freedom-platform/?lang=zh-TW">Freedom Platform · FreeTWAI</a></strong><br><sub>持續開發</sub></td>
-    <td>我參與自由工坊的共同開發，標明哪些代理權限仍在預覽階段，也協助發布 0.14.1 版。<br><sub>TypeScript · PostgreSQL · <a href="https://github.com/FreeTWAI/freedom-platform">原始碼 ↗</a></sub></td>
+    <td>我參與維護自由工坊的社群平台，標示仍在預覽階段的代理權限、修正已下架公會的連結，並協助發布版本。<br><sub><a href="https://github.com/FreeTWAI/freedom-platform">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/pdf-helper/?lang=zh-TW">PDF Helper</a></strong><br><sub>持續開發</sub></td>
-    <td>在瀏覽器重新排列頁面、製作小冊子。本機安裝版提供 40 種文件工具，包含文字辨識與 Office 格式轉換。<br><sub>JavaScript · Python · Tesseract · <a href="https://github.com/teddashh/pdf-helper">原始碼 ↗</a></sub></td>
+    <td>使用者能逐步比對同一頁 PDF 處理前後的差異。我設計的批次復原機制會保留已完成的檔案，只重試未完成的項目。<br><sub><a href="https://github.com/teddashh/pdf-helper">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/slides-helper/?lang=zh-TW">Slides Helper</a></strong><br><sub>持續開發</sub></td>
-    <td>從素材整理大綱，逐頁核對必要內容與版面，再用同一份簡報演練。<br><sub>Node.js · JavaScript · SQLite · <a href="https://github.com/teddashh/slides-helper">原始碼 ↗</a></sub></td>
+    <td>我開發的簡報編輯工具會並排顯示原稿與 AI 改稿。作者可逐頁選擇要採用的變更，也能還原先前版本。<br><sub><a href="https://github.com/teddashh/slides-helper">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/freeworkshop-issue-assets/?lang=zh-TW">freeworkshop-issue-assets</a></strong><br><sub>工具倉庫</sub></td>
-    <td>自由工坊的 Discord 機器人把已確認要提交的 GitHub 議題截圖存放在這裡。原附件連結過期後，讀者仍能看到圖片。<br><sub>GitHub · Discord bot · <a href="https://github.com/teddashh/freeworkshop-issue-assets">原始碼 ↗</a></sub></td>
+    <td>問題還沒解決，Discord 附件連結就可能已經過期。我為自由工坊維護公開截圖庫，保存 GitHub 問題回報所需的畫面。<br><sub><a href="https://github.com/teddashh/freeworkshop-issue-assets">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/zhan-dou-tuo-luo/?lang=zh-TW">AI 教你打陀螺</a></strong><br><sub>筆記</sub></td>
-    <td>從戰鬥陀螺 Beyblade X 的計分規則出發，分析三顆陀螺在一場比賽裡各自適合的角色。<br><sub>Markdown · 繁體中文 · <a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">原始碼 ↗</a></sub></td>
+    <td>我把 AI-Sister 的討論整理成繁體中文練習筆記，分析如何依戰鬥陀螺 Beyblade X 的計分規則安排三顆陀螺的出賽順序。<br><sub><a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">原始碼 ↗</a></sub></td>
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://teddashh.github.io/cases/reset-therapy/?lang=zh-TW">重置 Therapy</a></strong><br><sub>小玩具</sub></td>
-    <td>瀏覽器小遊戲模擬四組 AI 用量。按下重置會放出金龍，實際帳戶的額度不會改變。<br><sub>HTML · JavaScript · <a href="https://github.com/TED-H-com/reset-therapy">原始碼 ↗</a></sub></td>
+    <td>我把等待 AI 額度重置的經驗做成瀏覽器小遊戲。玩家按下模擬計數器的重置鍵，就能放出金龍。<br><sub><a href="https://github.com/TED-H-com/reset-therapy">原始碼 ↗</a></sub></td>
   </tr>
 </table>
 
@@ -204,4 +212,4 @@
   </picture>
 </p>
 
-<p align="center"><sub>只用公開資料，每天自動更新，圖是我 fork 的 <a href="https://github.com/TED-H-com/github-profile-summary-cards">github-profile-summary-cards</a> 畫的。</sub></p>
+<p align="center"><sub>公開活動統計由我維護的 <a href="https://github.com/TED-H-com/github-profile-summary-cards">github-profile-summary-cards</a> 產生。</sub></p>
