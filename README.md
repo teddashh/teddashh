@@ -16,7 +16,7 @@
 
 # Ted Huang
 
-As Assistant Manager for Cybersecurity at a manufacturing company, I review incidents across plants and assess application permissions in Microsoft Entra ID. When I build my own software, I ask a related question. **What evidence would you need before letting an AI agent take the next step?**
+I’m an assistant manager in cybersecurity for a manufacturer. I review incidents across plants and assess application permissions in Microsoft Entra ID. A similar question comes up in my own software projects. **What evidence would you need before letting an AI agent take the next step?**
 
 [Career and selected work](https://teddashh.github.io/experience/?lang=en) · [Website](https://www.ted-h.com/) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [Email](mailto:ted@ted-h.com)
 
@@ -24,7 +24,7 @@ As Assistant Manager for Cybersecurity at a manufacturing company, I review inci
 
 I joined Diamond Wipes International at the IT help desk and went on to become Director of Organizational Development / Information Technology. Two decisions from those years still shape how I design software.
 
-**What should the system remember?** I led the technical design when we reimplemented Microsoft Dynamics NAV. Each plant needed its own bills of materials and production routings. Finance needed a continuous record across the changeover. We migrated general ledger entries dating back to 2007.
+**What should the system remember?** I led the technical design when we reimplemented Microsoft Dynamics NAV. Our project manager was also an industrial engineer. Together we mapped how materials and production steps varied by plant, then set up separate bills of materials and routings. Finance needed a continuous record across the changeover. We migrated general ledger entries dating back to 2007.
 
 **What should a manager see?** I led the rollout of Domo across six departments. We narrowed more than 500 candidate indicators to fewer than 100. In monthly and quarterly reviews, management could examine downtime and yield alongside on-time delivery and gross margin. On the production floor, our team connected more than 100 packaging and filling machines to SQL Server and automated daily reporting on overall equipment effectiveness.
 

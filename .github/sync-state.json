@@ -1,7 +1,7 @@
 {
   "files": {
-    "README.md": "d06dbb2e2f4896415d2ec9829ec6b2c62b2dbedd49cdae1c8548c7fb7a330432",
-    "README.zh-TW.md": "647427aaea3f15818fe02b39abe2137cc0e28d26a93aa1ceccaf08ad1d0d8c10",
+    "README.md": "3222695afbb23100d34a330d68e02911f31de6c1045b6fa2ebeb8fec128f0646",
+    "README.zh-TW.md": "e743605a34bf213fade10ca673dc4fbc3e174ce3531a95ccfae79336f4a2e40c",
     "assets/profile-group-agents-en.svg": "f3638af4f1b91c1a13fc2fc16a990e013038d911e9ff553b895e157209c359c1",
     "assets/profile-group-agents-zh.svg": "b3a7e02386d362d49822e1f0c65fafbdc5dd1a366278804c3aaad8a0d863ab31",
     "assets/profile-group-ai-tools-en.svg": "178eb7892bae5198d481c52d10cbab8f3282e87b39f0a060d6ad81db49bec292",
@@ -34,6 +34,6 @@
     "projects/tokenmonster.md": "9206768a42bf387ea7805d7f042726599c873496dccd8bb88f73383b71696842",
     "projects/zhan-dou-tuo-luo.md": "c20e01bef112885696d3154b977f9ba5c6f1b54618ce2bffc0cc21b4a174b09a"
   },
-  "sha": "5ca7031f70810e87a29f8dd9278eace25a7bf158",
+  "sha": "95f62dc10805a3171d3e8080a82cd9c104a35a24",
   "source": "TED-H-com/teddashh"
 }
