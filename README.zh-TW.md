@@ -20,13 +20,15 @@
 
 [職涯與代表案例](https://teddashh.github.io/experience/?lang=zh-TW) · [個人網站](https://www.ted-h.com/zh_TW) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [聯絡我](mailto:ted@ted-h.com)
 
-## 兩個影響我設計系統的決定
+## 從第一位專職資訊人員到組織發展與資訊技術主管
 
-在 Diamond Wipes International，我從資訊服務台做起，接手系統管理、帶領團隊，後來擔任資訊經理，再接任組織發展與資訊技術主管。重新導入 ERP 和規劃經營分析報表時，我得從兩個角度看待同一批營運資料。
+2010 年加入 Diamond Wipes International 時，我一個人支援兩座工廠、約 100 位辦公室使用者。後來成為資訊督導，我帶領四名同仁，服務範圍擴到三座廠、150 人。接任資訊與系統經理後，我負責跨廠 ERP 的技術架構。2017 年底接手組織發展與資訊技術工作，職責也擴及董事會的績效指標、行銷團隊和三個品牌網站。
 
-**哪些資料一定要留下來？** 重新導入 Microsoft Dynamics NAV 時，我負責技術架構。各廠的用料和加工順序不同，我和具工業工程背景的專案經理一起設計各廠的物料清單與製程路線。對財務同仁來說，換系統後還要能查舊帳。團隊把 2007 年以來的總帳明細一併移轉到新系統。
+**同一項產品，兩座工廠的做法可以不同。** 重新導入 [Microsoft Dynamics NAV](https://teddashh.github.io/experience/?lang=zh-TW#nav) 時，我和具工業工程背景的專案經理從各廠的用料、加工順序著手，讓生產排程反映各廠實況。團隊也把批號追溯、暫停放行和召回納入作業流程，並保留 2007 年以來的總帳明細。
 
-**主管開會時，哪些數字值得看？** 我主導六個部門導入 Domo，和團隊從 500 多項候選指標中篩選出不到 100 項。到了月會和季會，主管能把停機時間、良率、準時交貨率和毛利率放在一起檢視。生產端另有一套系統，團隊把 100 多台包裝機與充填機的資料寫入 SQL Server，每天自動產出設備綜合效率（OEE）報表。
+**機台紀錄和經營指標，各有不同用途。** 我參與開發的 [EUMS](https://teddashh.github.io/experience/?lang=zh-TW#eums) 將 100 多台包裝機和充填機的資料寫入 SQL Server，自動產出設備綜合效率日報。另一次，我主導六個部門導入 [Domo](https://teddashh.github.io/experience/?lang=zh-TW#domo)，和團隊從 500 多項候選指標選出不到 100 項。這些報表讓經營團隊能同時檢視生產、交期與毛利，也用於企業盡職調查。
+
+[Salesforce 跨部門導入](https://teddashh.github.io/experience/?lang=zh-TW#salesforce) · [新廠建置](https://teddashh.github.io/experience/?lang=zh-TW#plant) · [倉儲條碼](https://teddashh.github.io/experience/?lang=zh-TW#warehouse) · [企業郵件移轉](https://teddashh.github.io/experience/?lang=zh-TW#collaboration)
 
 ## 三件獨立開發的作品
 

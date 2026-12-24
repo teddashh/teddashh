@@ -20,13 +20,15 @@ I’m an assistant manager in cybersecurity for a manufacturer. I review inciden
 
 [Career and selected work](https://teddashh.github.io/experience/?lang=en) · [Website](https://www.ted-h.com/) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [Email](mailto:ted@ted-h.com)
 
-## What I learned building systems for factories
+## From the first IT hire to Director of Organizational Development / Information Technology
 
-I joined Diamond Wipes International at the IT help desk and went on to become Director of Organizational Development / Information Technology. Two decisions from those years still shape how I design software.
+I joined Diamond Wipes International in 2010 as its first dedicated IT employee, supporting two plants and about 100 office users. I later supervised a team of four supporting three plants and 150 users. As IT and systems manager, I led the technical design of a multi-plant ERP implementation. In late 2017 my responsibilities expanded to include performance measures for board meetings, the marketing team and three brand websites.
 
-**What should the system remember?** I led the technical design when we reimplemented Microsoft Dynamics NAV. Our project manager was also an industrial engineer. Together we mapped how materials and production steps varied by plant, then set up separate bills of materials and routings. Finance needed a continuous record across the changeover. We migrated general ledger entries dating back to 2007.
+**Two plants can make the same product differently.** When we reimplemented [Microsoft Dynamics NAV](https://teddashh.github.io/experience/?lang=en#nav), our project manager, an industrial engineer, helped me map the materials and operations at each site. We set up plant-specific bills of materials and routings, supported lot holds and recall tracing, and preserved ledger entries dating back to 2007.
 
-**What should a manager see?** I led the rollout of Domo across six departments. We narrowed more than 500 candidate indicators to fewer than 100. In monthly and quarterly reviews, management could examine downtime and yield alongside on-time delivery and gross margin. On the production floor, our team connected more than 100 packaging and filling machines to SQL Server and automated daily reporting on overall equipment effectiveness.
+**Machine records and management reports serve different decisions.** I helped build [EUMS](https://teddashh.github.io/experience/?lang=en#eums), which collected readings from over 100 packaging and filling machines in SQL Server and automated daily equipment effectiveness reports. In a separate [Domo](https://teddashh.github.io/experience/?lang=en#domo) rollout across six departments, I led a team that narrowed more than 500 candidate measures to fewer than 100. Executives could examine production, delivery and margins together. The reports also supported corporate due diligence.
+
+[Salesforce program](https://teddashh.github.io/experience/?lang=en#salesforce) · [New plant](https://teddashh.github.io/experience/?lang=en#plant) · [Warehouse barcodes](https://teddashh.github.io/experience/?lang=en#warehouse) · [Email migration](https://teddashh.github.io/experience/?lang=en#collaboration)
 
 ## Three projects you can inspect
 
